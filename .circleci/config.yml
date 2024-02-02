@@ -1,6 +1,6 @@
 CIMG_NODE_VERSION: &CIMG_NODE_VERSION "cimg/node:20.10"  # Version of node in .nvmrc in your theme.
 CIMG_PHP_VERSION: &CIMG_PHP_VERSION "8.2" # This is the version of PHP set in pantheon.yml/docksal.env.
-TERMINUS_SITE: &TERMINUS_SITE "PANTHEON_MACHINE_NAME"
+TERMINUS_SITE: &TERMINUS_SITE "dry-eye-summit"
 THEME_PATH: &THEME_PATH "web/wp-content/themes/custom/THEME"
 
 DEPLOYMENT_DEFAULTS: &DEPLOYMENT_DEFAULTS
@@ -61,27 +61,6 @@ jobs:
     steps:
       - checkout
       - ci-tools/copy-ssh-key
-      # Standard Cache plus fallback
-      - restore_cache:
-          name: Restore Node cache
-          keys:
-            - node_cache-{{ checksum "web/wp-content/themes/custom/THEME/package-lock.json" }}
-            - node_cache-
-      - run:
-          name: Compile Theme Assets
-          path: *THEME_PATH
-          command: |
-            npm ci
-            node node_modules/.bin/kanopi-pack standard
-      - save_cache:
-          name: Save node cache
-          key: node_cache-{{ checksum "web/wp-content/themes/custom/THEME/package-lock.json" }}
-          paths:
-            - ~/.npm
-      - persist_to_workspace:
-          root: *THEME_PATH
-          paths:
-            - assets/dist
   pantheon-deploy:
     <<: *DEPLOYMENT_DEFAULTS
     steps:

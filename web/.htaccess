@@ -96,10 +96,10 @@ RewriteRule . /index.php [L]
 
 # MalCare WAF
 <IfModule LiteSpeed>
-  php_value auto_prepend_file '/home2/abbeyeye/dryeyesummit.ca/malcare-waf.php'
+#  php_value auto_prepend_file '/home2/abbeyeye/dryeyesummit.ca/malcare-waf.php'
 </IfModule>
 <IfModule lsapi_module>
-  php_value auto_prepend_file '/home2/abbeyeye/dryeyesummit.ca/malcare-waf.php'
+#  php_value auto_prepend_file '/home2/abbeyeye/dryeyesummit.ca/malcare-waf.php'
 </IfModule>
 <Files ".user.ini">
 <IfModule mod_authz_core.c>
