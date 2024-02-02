@@ -1,0 +1,39 @@
+#!/bin/bash
+ 
+set -eo pipefail
+
+DEFAULT_BRANCH="main"
+
+# This script deploys the build artifact to Pantheon, skipping CI environments (unless they are default)
+if [[ "$TERMINUS_ENV" == "ci"* ]] && [[ "$CI_BRANCH" != "$DEFAULT_BRANCH" ]]; then
+	exit 0
+fi
+ 
+# Authenticate with Terminus
+terminus -n auth:login --machine-token="$TERMINUS_TOKEN"
+ 
+# Wake dev environment
+terminus -n env:wake "$TERMINUS_SITE.dev"
+ 
+# Remove any existing CI environments (should not exist)
+terminus -n build:env:delete:ci "$TERMINUS_SITE" --keep=0 --yes
+
+# Remove multidev environments associated with merged or closed PRs.
+terminus -n build:env:delete:pr "$TERMINUS_SITE" --yes
+ 
+if [[ "$CI_BRANCH" != "$DEFAULT_BRANCH" ]]; then
+  # Create a new multidev environment (or push to an existing one)
+  terminus -n build:env:create "$TERMINUS_SITE.dev" "$TERMINUS_ENV" --yes
+else
+  TERMINUS_ENV="dev"
+ 
+  # Push to the dev environment
+  terminus -n build:env:push "$TERMINUS_SITE.$TERMINUS_ENV" --yes
+  
+  # Delete old multidev environments associated
+  # with a PR that has been merged or closed.
+  terminus -n build:env:delete:pr $TERMINUS_SITE --yes
+fi
+ 
+# Clear the pantheon environment cache
+terminus -n env:clear-cache "$TERMINUS_SITE.$TERMINUS_ENV"
