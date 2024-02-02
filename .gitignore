@@ -1,0 +1,154 @@
+# ignore OS generated files
+.DS_Store
+**/.DS_Store
+ehthumbs.db
+Thumbs.db
+
+# ignore Editor files
+*.sublime-project
+*.sublime-workspace
+*.komodoproject
+.idea
+.vscode
+
+# wpengine specific
+.smushit-status
+.gitattributes
+_wpeprivate*
+web/wp-content/object-cache.php
+web/wp-content/mu-plugins/mu-plugin.php
+web/wp-content/mu-plugins/slt-force-strong-passwords.php
+web/wp-content/mu-plugins/stop-long-comments.php
+web/wp-content/mu-plugins/force-strong-passwords*
+web/wp-content/mu-plugins/wpengine-common*
+web/wp-content/mysql.sql
+
+# wp core (as of 4.9.5)
+web/composer.json
+web/db-config.php
+web/index.php
+web/license.txt
+web/readme.html
+web/wp-activate.php
+web/wp-app.php
+web/wp-atom.php
+web/wp-blog-header.php
+web/wp-comments-post.php
+web/wp-commentsrss2.php
+web/wp-config-local.php
+web/wp-config-sample.php
+web/wp-config-local.php
+web/wp-cron.php
+web/wp-feed.php
+web/wp-links-opml.php
+web/wp-load.php
+web/wp-login.php
+web/composer.lock
+web/wp-mail.php
+web/wp-rdf.php
+web/wp-rss.php
+web/wp-rss2.php
+web/wp-pass.php
+web/wp-register.php
+web/wp-settings.php
+web/wp-signup.php
+web/wp-trackback.php
+web/xmlrpc.php
+web/wp-admin
+web/wp-includes
+web/wp-content/index.php
+web/wp-content/themes/twentyten
+web/wp-content/themes/twentyeleven
+web/wp-content/themes/twentytwelve
+web/wp-content/themes/twentythirteen
+web/wp-content/themes/twentyfourteen
+web/wp-content/themes/twentyfifteen
+web/wp-content/themes/twentysixteen
+web/wp-content/themes/twentyseventeen
+web/wp-content/themes/twentyeighteen
+web/wp-content/themes/twentynineteen
+web/wp-content/themes/twentytwenty
+web/wp-content/themes/twentytwentyone
+web/wp-content/themes/twentytwentytwo
+web/wp-content/themes/twentytwentythree
+web/wp-content/themes/twentytwentyfour
+web/wp-content/themes/index.php
+
+# ignore everything in the "wp-content" directory, except:
+# mu-plugins, plugins, and themes directories
+web/wp-content/uploads
+!web/wp-content/config/
+!web/wp-content/object-cache.php
+
+# ignore all mu-plugins, plugins, and themes
+# unless explicitly allowed at the end of this file
+# web/wp-content/mu-plugins/*
+web/wp-content/plugins/*
+web/wp-content/themes/*
+
+# large/disallowed file types
+# a CDN should be used for these
+*.hqx
+*.bin
+*.exe
+*.dll
+*.deb
+*.dmg
+*.iso
+*.img
+*.msi
+*.msp
+*.msm
+*.mid
+*.midi
+*.kar
+*.mp3
+*.ogg
+*.m4a
+*.ra
+*.3gpp
+*.3gp
+*.mp4
+*.mpeg
+*.mpg
+*.mov
+*.webm
+*.flv
+*.m4v
+*.mng
+*.asx
+*.asf
+*.wmv
+*.avi
+*.log
+*.sql
+*.gzip
+
+
+# Custom plugins/themes need to be explicitly excluded from being ignored so they can be committed.
+# themes
+!web/wp-content/themes/custom
+!web/wp-content/themes/custom/THEME
+#plugins
+
+
+# must use plugins
+!web/wp-content/mu-plugins/000-kanopi-app-loader.php
+!web/wp-content/mu-plugins/001-kanopi-wp-cfm.php
+!web/wp-content/mu-plugins/pantheon/
+!web/wp-content/mu-plugins/pantheon.php
+
+# Example of how to exclude a custom plugin or a plugin that is not available from wpackagist.
+# !web/wp-content/plugins/gravityforms/
+
+# Docksal
+.docksal/docksal-local.env
+web/wp-config-local.php
+
+web/wp-content/mu-plugins/vendor/
+web/wp-content/themes/custom/**/vendor/
+node_modules/
+web/wp-content/themes/custom/**/assets/dist/
+
+# ACF Pro local auth file
+auth.json

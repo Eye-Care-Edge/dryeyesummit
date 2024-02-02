@@ -1,0 +1,132 @@
+<?xml version="1.0"?>
+<ruleset name="kanopi">
+	<description>
+		Custom PHPCS ruleset using WordPress and PSR standards,
+		configured per Ruleset and per directory/file.
+	</description>
+
+	<!-- Enable progress bar -->
+	<arg value="ps"/>
+
+	<!-- Limits scope to PHP files only -->
+	<arg name="extensions" value="php"/>
+
+	<!-- Set severity to 1 due to the default configuration of WordPress VIP Go -->
+	<arg name="severity" value="1"/>
+
+	<!--
+	Suppress errors thrown by WordPress Coding Standards when run on PHP 8.0+.
+	See https://github.com/WordPress/WordPress-Coding-Standards/issues/2035
+	-->
+	<ini name="error_reporting" value="E_ALL &#38; ~E_DEPRECATED"/>
+
+	<!-- =============================================== -->
+	<!--  Exclude Filtering - Skips all non-custom files -->
+	<!-- =============================================== -->
+
+	<!-- Explicitly exclude directories with no custom code, this narrows your file filter -->
+	<!-- Relative/regex matches test every file, for performance, limit the files those pattens test -->
+
+	<!-- Exclude the Pantheon specific folders without custom code -->
+	<exclude-pattern>mu-plugins/pantheon/*</exclude-pattern>
+	<exclude-pattern>mu-plugins/pantheon.php</exclude-pattern>
+
+	<!-- Exclude the WordPress wp-content standard folders without custom code -->
+	<exclude-pattern>uploads/*</exclude-pattern>
+
+	<!-- Exclude all Node Modules and Composer folders, no matter how deep they are nested -->
+	<exclude-pattern>*/node_modules/*</exclude-pattern>
+	<exclude-pattern>*/vendor/*</exclude-pattern>
+
+	<!-- ======================================================================================= -->
+	<!-- Exclude Filtering - Project Specific - (CHOOSE ONE OF THE FOLLOWING) - Support of Build -->
+	<!-- ======================================================================================= -->
+
+	<!-- ==================================================== -->
+	<!-- Standard Build Project - Custom Plugin & Theme Files -->
+	<!-- ==================================================== -->
+
+	<!-- Narrow the filter, one level at a time, excludes random directories like Cache or Security plugin temp directories -->
+	<!-- Includes any committed mu-plugins files (i.e. Composer Autoloader), along with all Plugins and Themes , this is a regular expression. -->
+	<exclude-pattern type="relative">^(?!mu\-plugins|plugins|themes).+</exclude-pattern>
+
+	<!-- Exclude all plugins, except custom coded plugins. The exclude pattern is a regular expression. -->
+	<exclude-pattern type="relative">^plugins/(?!kanopi\-companion).+</exclude-pattern>
+
+	<!-- Exclude all themes, except custom themes. The exclude pattern is a regular expression. -->
+	<!-- For example, exclude all themes which do not begin with "custom" or are in the directory "custom/": -->
+	<exclude-pattern type="relative">^themes/(?!custom).+</exclude-pattern>
+
+	<!-- ================= -->
+	<!-- Rules Definitions -->
+	<!-- ================= -->
+
+	<!-- Test for PHP version compatibility, uses custom rules phpcompatibility/php-compatibility -->
+	<!-- Change "testVersion" to match the target PHP version of the site -->
+	<config name="testVersion" value="8.2"/>
+	<rule ref="PHPCompatibility"/>
+
+	<!-- Use {@inheritDoc} for inheriting function parameter and return descriptions from ancestor classes -->
+	<rule ref="Squiz.Commenting.FunctionComment">
+		<properties>
+			<property name="skipIfInheritdoc" value="true"/>
+		</properties>
+	</rule>
+
+	<!-- Convert all long arrays to short array syntax -->
+	<rule ref="Generic.Arrays.DisallowLongArraySyntax" />
+
+	<!-- Include WordPress Core Rulesets with the following Exceptions -->
+	<rule ref="WordPress">
+		<!-- Disables the conversion of short array to long array -->
+		<exclude name="Universal.Arrays.DisallowShortArraySyntax"/>
+		<!-- Disables a few WordPress Core opinionated comment related rules, like requiring punctuation -->
+		<exclude name="Squiz.Commenting.InlineComment.InvalidEndChar"/>
+		<exclude name="Squiz.Commenting.FunctionComment.ParamCommentFullStop"/>
+		<!-- Allows camel-case variable names instead of enforcing snake case -->
+		<exclude name="WordPress.NamingConventions.ValidVariableName"/>
+	</rule>
+
+	<!-- Ignore white-space in Comments and Inline HTML -->
+	<rule ref="Universal.WhiteSpace.PrecisionAlignment">
+		<properties>
+			<property name="ignoreAlignmentBefore" type="array"
+					  value="T_COMMENT,T_INLINE_HTML,T_DOC_COMMENT_WHITESPACE"/>
+		</properties>
+	</rule>
+
+	<!-- Verify compatability of WP Functions for a given version or higher -->
+	<rule ref="WordPress.WP.DeprecatedFunctions">
+		<properties>
+			<!-- Adjust this value as WordPress is updated -->
+			<property name="minimum_wp_version" value="6.4"/>
+		</properties>
+	</rule>
+
+	<!-- WordPress VIP Go Standards: Additional stricter security rules -->
+	<rule ref="WordPress-VIP-Go" />
+
+	<!-- ====================================== -->
+	<!-- (Optional) Namespaced Code Definitions -->
+	<!-- ====================================== -->
+
+	<!-- In the following examples, assume: -->
+	<!--  - Custom plugin "kanopi-companion" - We exclude the whole plugin  -->
+	<!--  - Custom theme "kanopi-theme" - Use WPCS for standard file, namespaced files via Composer in the themes /src directory -->
+
+	<!-- Ignore WordPress Function Naming for PSR-4 code -->
+	<!-- When using custom plugins and themes with Namespaced code, ignore WordPress function naming -->
+	<!-- This allows camelCase function names instead of snake case -->
+	<rule ref="WordPress.NamingConventions.ValidFunctionName">
+		<exclude-pattern>*/plugins/kanopi-companion/**/*</exclude-pattern>
+		<exclude-pattern>*/themes/custom/struts/src/**/*</exclude-pattern>
+	</rule>
+
+	<!-- Ignore WordPress File Naming for PSR-4 Namespaces -->
+	<!-- When using custom plugins and themes with Namespaced code, ignore WordPress file naming -->
+	<!-- This allows file names to match class names for autoloading -->
+	<rule ref="WordPress.Files">
+		<exclude-pattern>*/plugins/kanopi-companion/**/*</exclude-pattern>
+		<exclude-pattern>*/themes/custom/struts/src/**/*</exclude-pattern>
+	</rule>
+</ruleset>

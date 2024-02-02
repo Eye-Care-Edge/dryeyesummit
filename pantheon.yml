@@ -1,0 +1,53 @@
+# Put overrides to your pantheon.upstream.yml file here.
+# For more information, see: https://pantheon.io/docs/pantheon-yml/
+api_version: 1
+php_version: 8.0
+web_docroot: true
+database:
+  version: 10.4
+build_step: false
+enforce_https: full+subdomains
+
+protected_web_paths:
+  - /private/
+  ## Block urls that generate pageviews/cost on Pantheon.
+  - /autodiscover/autodiscover.xml
+  - /AutoDiscover/autodiscover.xml
+
+# Pantheon Workflows.
+workflows:
+  clone_database:
+    after:
+      - type: webphp
+        description: Multidev search-replace for network sites.
+        script: private/scripts/db_search_replace.php
+
+  create_cloud_development_environment:
+    after:
+      - type: webphp
+        description: Multidev search-replace for network sites.
+        script: private/scripts/db_search_replace.php
+
+  sync_code:
+    after:
+      - type: webphp
+        description: Import configuration with WP-CFM after pushing up code.
+        script: private/scripts/wp_cfm.php
+      - type: webphp
+        description: Log to New Relic
+        script: private/pantheon/new-relic.php
+      - type: webphp
+        description: Post deployment steps
+        script: private/pantheon/post-deploy.php
+
+  deploy:
+    after:
+      - type: webphp
+        description: Import configuration with WP-CFM after deployment.
+        script: private/scripts/wp_cfm.php
+      - type: webphp
+        description: Log to New Relic
+        script: private/pantheon/new-relic.php
+      - type: webphp
+        description: Post deployment steps
+        script: private/pantheon/post-deploy.php

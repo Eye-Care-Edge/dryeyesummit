@@ -1,0 +1,99 @@
+{
+    "name": "kanopi/wp-starter",
+    "description": "",
+    "type": "project",
+    "keywords": [],
+    "repositories": {
+        "wpackagist": {
+            "type": "composer",
+            "url": "https://wpackagist.org"
+        },
+        "kanopi": {
+            "type": "composer",
+            "url": "https://kanopi.github.io/composer"
+        },
+        "connect.advancedcustomfields.com": {
+            "type": "composer",
+            "url": "https://connect.advancedcustomfields.com"
+        }
+    },
+    "require": {
+        "php": ">=8.2",
+        "composer/installers": "2.x-dev",
+        "cweagans/composer-patches": "^1.7",
+		"johnpbloch/wordpress-core": "~6.4.2",
+        "kanopi/pack-asset-loader": "~1.0.3",
+        "oomphinc/composer-installers-extender": "^2",
+        "wpackagist-plugin/acf-extended": "0.8.9.5",
+        "wpackagist-plugin/better-wp-security": "~9.1.0",
+        "wpackagist-plugin/pantheon-advanced-page-cache": "~1.4.2",
+        "wpackagist-plugin/safe-svg": "~2.2.2",
+        "wpackagist-plugin/wordpress-seo": "~21.6",
+        "wpackagist-plugin/wp-mail-smtp": "~3.10.0",
+        "wpackagist-plugin/wp-native-php-sessions": "~1.4.3",
+        "wpackagist-plugin/wp-redis": "~1.4.4",
+        "wpackagist-plugin/launch-checklist": "^1.0",
+        "wpackagist-plugin/ns-cloner-site-copier": "^4.2",
+        "wpackagist-plugin/phastpress": "^2.12",
+        "wpackagist-plugin/performance-lab":"2.7.0",
+        "wpackagist-plugin/redirection": "^5.3",
+        "wpackagist-plugin/wp-cfm": "^1.7"
+    },
+    "require-dev": {
+        "automattic/vipwpcs": "~3.0.0",
+        "php-stubs/acf-pro-stubs": "~6.1.7",
+        "phpcompatibility/php-compatibility": "10.x-dev",
+        "phpunit/phpunit": "~9.6.12",
+        "roave/security-advisories": "dev-master"
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "config": {
+        "vendor-dir": "web/wp-content/mu-plugins/vendor",
+        "preferred-install": "dist",
+        "optimize-autoloader": true,
+        "sort-packages": true,
+        "platform": {
+            "php": "8.2"
+        },
+        "allow-plugins": {
+            "composer/installers": true,
+			"dealerdirect/phpcodesniffer-composer-installer": true,
+			"oomphinc/composer-installers-extender": true,
+			"cweagans/composer-patches": true
+        }
+    },
+    "scripts": {
+        "move-core-files": [
+			"rsync -az --delete --exclude 'wp-content' web/wp-content/mu-plugins/vendor/johnpbloch/wordpress-core/* web/",
+			"echo 'Moved core files to web directory'"
+		],
+		"phpcs": [
+			"Composer\\Config::disableProcessTimeout",
+			"web/wp-content/mu-plugins/vendor/bin/phpcs -s --standard=\"./.phpcs.xml.dist\" ./web/wp-content"
+		],
+		"phpcbf": [
+			"Composer\\Config::disableProcessTimeout",
+			"web/wp-content/mu-plugins/vendor/bin/phpcbf -s --standard=\"./.phpcs.xml.dist\" ./web/wp-content"
+		],
+		"post-install-cmd": [
+			"@move-core-files"
+		],
+		"post-update-cmd": [
+			"@move-core-files"
+		]
+    },
+    "extra": {
+        "installer-paths": {
+            "web/wp-content/plugins/{$name}/": [
+                "type:wordpress-plugin"
+            ],
+            "web/wp-content/themes/{$name}/": [
+                "type:wordpress-theme"
+            ],
+            "web/wp-content/themes/custom/{$name}/": [
+                "type:wordpress-theme-custom"
+            ]
+        }
+    }
+}

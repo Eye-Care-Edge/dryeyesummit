@@ -1,0 +1,4 @@
+app_*
+db_*
+aggregate-logs
+report.html

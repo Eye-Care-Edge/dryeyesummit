@@ -1,0 +1,7 @@
+pre-push:
+  parallel: true
+  commands:
+    code-fix:
+      run: fin composer -n phpcbf
+    code-sniff:
+      run: fin composer -n phpcs
