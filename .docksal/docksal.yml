@@ -1,0 +1,52 @@
+version: "3.9"
+
+services:
+  pma:
+    hostname: pma
+    image: phpmyadmin/phpmyadmin
+    environment:
+      - PMA_HOST=db
+      - PMA_USER=root
+      - PMA_PASSWORD=${MYSQL_ROOT_PASSWORD:-root}
+    labels:
+      - io.docksal.virtual-host=pma.${VIRTUAL_HOST}
+  web:
+    extends:
+      file: ${HOME}/.docksal/stacks/services.yml
+      service: nginx
+    environment:
+      - WP_THEME_ASSETS_HOST_SUBDOMAIN
+      - WP_THEME_RELATIVE_PATH
+      - WP_THEME_SLUG
+      - NGINX_VHOST_PRESET=wordpress
+  cli:
+    environment:
+      - WP_ADMIN_USER
+      - WP_ADMIN_PASS
+      - WP_ADMIN_EMAIL
+      - WP_THEME_ASSETS_HOST_SUBDOMAIN
+      - WP_THEME_RELATIVE_PATH
+      - WP_THEME_SLUG
+      - PHP_IDE_CONFIG=serverName=${VIRTUAL_HOST}
+      - COMPOSER_MEMORY_LIMIT=-1
+      - VIRTUAL_HOST
+      - CONFIG_CERTS
+      - DB_HOST=db
+      - DB_NAME=default
+      - DB_USER=user
+      - DB_PASSWORD=user
+      - PANTHEON_INDEX_HOST=solr
+      - PANTHEON_INDEX_PORT=8983
+      - SOLR_POWER_SCHEME=http
+      - SOLR_PATH=/solr
+      - CACHE_HOST=redis
+      - CACHE_PORT=6379
+      - CACHE_PASSWORD=''
+      - TOKEN_PATH
+      - PUPPETEER_SKIP_DOWNLOAD=true
+      - PUPPETEER_EXECUTABLE_PATH=/usr/bin/chromium
+    labels:
+      - io.docksal.virtual-host=${WP_THEME_ASSETS_HOST_SUBDOMAIN}.${VIRTUAL_HOST}
+      - io.docksal.virtual-port=4400
+    expose:
+      - 4400
