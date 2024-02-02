@@ -1,0 +1,345 @@
+[19-Dec-2023 19:07:52 UTC] PHP Warning:  Undefined property: stdClass::$plugin in /home2/abbeyeye/dryeyesummit.ca/wp-admin/includes/class-wp-automatic-updater.php on line 228
+[19-Dec-2023 19:07:52 UTC] PHP Warning:  Undefined property: stdClass::$plugin in /home2/abbeyeye/dryeyesummit.ca/wp-admin/includes/class-wp-automatic-updater.php on line 228
+[19-Dec-2023 19:07:52 UTC] PHP Warning:  Undefined property: stdClass::$plugin in /home2/abbeyeye/dryeyesummit.ca/wp-admin/includes/class-wp-automatic-updater.php on line 228
+[19-Dec-2023 19:07:52 UTC] PHP Warning:  Undefined property: stdClass::$plugin in /home2/abbeyeye/dryeyesummit.ca/wp-admin/includes/class-wp-automatic-updater.php on line 228
+[19-Dec-2023 19:30:59 UTC] PHP Warning:  ftp_nb_fput(): php_connect_nonb() failed: Operation now in progress (115) in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/updraftplus/addons/sftp.php on line 1057
+[19-Dec-2023 19:30:59 UTC] PHP Warning:  ftp_nb_fput(): WordPress Backup Folder/Dry Eye Summit/backup_2023-12-19-1925_Dry_Eye_Summit_a2fc67834d41-plugins.zip: No such file or directory. in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/updraftplus/addons/sftp.php on line 1057
+[19-Dec-2023 19:31:00 UTC] PHP Warning:  ftp_nb_fput(): php_connect_nonb() failed: Operation now in progress (115) in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/updraftplus/addons/sftp.php on line 1057
+[19-Dec-2023 19:31:00 UTC] PHP Warning:  ftp_nb_fput(): Entering Passive Mode (192,168,1,252,217,122) in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/updraftplus/addons/sftp.php on line 1057
+[19-Dec-2023 19:36:02 UTC] PHP Warning:  ftp_nb_fput(): php_connect_nonb() failed: Operation now in progress (115) in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/updraftplus/addons/sftp.php on line 1057
+[19-Dec-2023 19:36:02 UTC] PHP Warning:  ftp_nb_fput(): WordPress Backup Folder/Dry Eye Summit/backup_2023-12-19-1925_Dry_Eye_Summit_a2fc67834d41-plugins.zip: No such file or directory. in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/updraftplus/addons/sftp.php on line 1057
+[19-Dec-2023 19:36:02 UTC] PHP Warning:  ftp_nb_fput(): php_connect_nonb() failed: Operation now in progress (115) in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/updraftplus/addons/sftp.php on line 1057
+[19-Dec-2023 19:36:02 UTC] PHP Warning:  ftp_nb_fput(): Entering Passive Mode (192,168,1,252,217,249) in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/updraftplus/addons/sftp.php on line 1057
+[19-Dec-2023 19:36:14 UTC] PHP Warning:  ftp_nb_fput(): php_connect_nonb() failed: Operation now in progress (115) in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/updraftplus/addons/sftp.php on line 1057
+[19-Dec-2023 19:36:14 UTC] PHP Warning:  ftp_nb_fput(): WordPress Backup Folder/Dry Eye Summit/backup_2023-12-19-1925_Dry_Eye_Summit_a2fc67834d41-plugins.zip: No such file or directory. in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/updraftplus/addons/sftp.php on line 1057
+[19-Dec-2023 19:36:14 UTC] PHP Warning:  ftp_nb_fput(): php_connect_nonb() failed: Operation now in progress (115) in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/updraftplus/addons/sftp.php on line 1057
+[19-Dec-2023 19:36:14 UTC] PHP Warning:  ftp_nb_fput(): Entering Passive Mode (192,168,1,252,217,240) in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/updraftplus/addons/sftp.php on line 1057
+[19-Dec-2023 19:36:31 UTC] PHP Warning:  ftp_nb_fput(): php_connect_nonb() failed: Operation now in progress (115) in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/updraftplus/addons/sftp.php on line 1057
+[19-Dec-2023 19:36:31 UTC] PHP Warning:  ftp_nb_fput(): WordPress Backup Folder/Dry Eye Summit/backup_2023-12-19-1925_Dry_Eye_Summit_a2fc67834d41-plugins.zip: No such file or directory. in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/updraftplus/addons/sftp.php on line 1057
+[19-Dec-2023 19:36:32 UTC] PHP Warning:  ftp_nb_fput(): php_connect_nonb() failed: Operation now in progress (115) in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/updraftplus/addons/sftp.php on line 1057
+[19-Dec-2023 19:36:32 UTC] PHP Warning:  ftp_nb_fput(): Entering Passive Mode (192,168,1,252,217,175) in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/updraftplus/addons/sftp.php on line 1057
+[19-Dec-2023 19:42:06 UTC] PHP Warning:  ftp_nb_fput(): php_connect_nonb() failed: Operation now in progress (115) in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/updraftplus/addons/sftp.php on line 1057
+[19-Dec-2023 19:42:06 UTC] PHP Warning:  ftp_nb_fput(): WordPress Backup Folder/Dry Eye Summit/backup_2023-12-19-1925_Dry_Eye_Summit_a2fc67834d41-plugins.zip: No such file or directory. in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/updraftplus/addons/sftp.php on line 1057
+[19-Dec-2023 19:42:07 UTC] PHP Warning:  ftp_nb_fput(): php_connect_nonb() failed: Operation now in progress (115) in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/updraftplus/addons/sftp.php on line 1057
+[19-Dec-2023 19:42:07 UTC] PHP Warning:  ftp_nb_fput(): Entering Passive Mode (192,168,1,252,217,144) in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/updraftplus/addons/sftp.php on line 1057
+[19-Dec-2023 19:48:13 UTC] PHP Warning:  ftp_nb_fput(): php_connect_nonb() failed: Operation now in progress (115) in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/updraftplus/addons/sftp.php on line 1057
+[19-Dec-2023 19:48:13 UTC] PHP Warning:  ftp_nb_fput(): WordPress Backup Folder/Dry Eye Summit/backup_2023-12-19-1925_Dry_Eye_Summit_a2fc67834d41-plugins.zip: No such file or directory. in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/updraftplus/addons/sftp.php on line 1057
+[19-Dec-2023 19:48:14 UTC] PHP Warning:  ftp_nb_fput(): php_connect_nonb() failed: Operation now in progress (115) in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/updraftplus/addons/sftp.php on line 1057
+[19-Dec-2023 19:48:14 UTC] PHP Warning:  ftp_nb_fput(): Entering Passive Mode (192,168,1,252,218,79) in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/updraftplus/addons/sftp.php on line 1057
+[19-Dec-2023 19:53:09 UTC] PHP Warning:  ftp_nb_fput(): php_connect_nonb() failed: Operation now in progress (115) in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/updraftplus/addons/sftp.php on line 1057
+[19-Dec-2023 19:53:09 UTC] PHP Warning:  ftp_nb_fput(): WordPress Backup Folder/Dry Eye Summit/backup_2023-12-19-1925_Dry_Eye_Summit_a2fc67834d41-plugins.zip: No such file or directory. in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/updraftplus/addons/sftp.php on line 1057
+[19-Dec-2023 19:53:10 UTC] PHP Warning:  ftp_nb_fput(): php_connect_nonb() failed: Operation now in progress (115) in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/updraftplus/addons/sftp.php on line 1057
+[19-Dec-2023 19:53:10 UTC] PHP Warning:  ftp_nb_fput(): Entering Passive Mode (192,168,1,252,217,188) in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/updraftplus/addons/sftp.php on line 1057
+[19-Dec-2023 20:08:27 UTC] PHP Warning:  ftp_nb_fput(): php_connect_nonb() failed: Operation now in progress (115) in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/updraftplus/addons/sftp.php on line 1057
+[19-Dec-2023 20:08:27 UTC] PHP Warning:  ftp_nb_fput(): WordPress Backup Folder/Dry Eye Summit/backup_2023-12-19-1925_Dry_Eye_Summit_a2fc67834d41-plugins.zip: No such file or directory. in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/updraftplus/addons/sftp.php on line 1057
+[19-Dec-2023 20:08:27 UTC] PHP Warning:  ftp_nb_fput(): php_connect_nonb() failed: Operation now in progress (115) in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/updraftplus/addons/sftp.php on line 1057
+[19-Dec-2023 20:08:27 UTC] PHP Warning:  ftp_nb_fput(): Entering Passive Mode (192,168,1,252,217,9) in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/updraftplus/addons/sftp.php on line 1057
+[19-Dec-2023 20:26:53 UTC] PHP Warning:  ftp_nb_fput(): php_connect_nonb() failed: Operation now in progress (115) in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/updraftplus/addons/sftp.php on line 1057
+[19-Dec-2023 20:26:53 UTC] PHP Warning:  ftp_nb_fput(): WordPress Backup Folder/Dry Eye Summit/backup_2023-12-19-1925_Dry_Eye_Summit_a2fc67834d41-plugins.zip: No such file or directory. in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/updraftplus/addons/sftp.php on line 1057
+[19-Dec-2023 20:26:54 UTC] PHP Warning:  ftp_nb_fput(): php_connect_nonb() failed: Operation now in progress (115) in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/updraftplus/addons/sftp.php on line 1057
+[19-Dec-2023 20:26:54 UTC] PHP Warning:  ftp_nb_fput(): Entering Passive Mode (192,168,1,252,217,104) in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/updraftplus/addons/sftp.php on line 1057
+[19-Dec-2023 20:31:53 UTC] PHP Warning:  ftp_nb_fput(): php_connect_nonb() failed: Operation now in progress (115) in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/updraftplus/addons/sftp.php on line 1057
+[19-Dec-2023 20:31:53 UTC] PHP Warning:  ftp_nb_fput(): WordPress Backup Folder/Dry Eye Summit/backup_2023-12-19-1925_Dry_Eye_Summit_a2fc67834d41-plugins.zip: No such file or directory. in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/updraftplus/addons/sftp.php on line 1057
+[19-Dec-2023 20:31:54 UTC] PHP Warning:  ftp_nb_fput(): php_connect_nonb() failed: Operation now in progress (115) in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/updraftplus/addons/sftp.php on line 1057
+[19-Dec-2023 20:31:54 UTC] PHP Warning:  ftp_nb_fput(): Entering Passive Mode (192,168,1,252,217,228) in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/updraftplus/addons/sftp.php on line 1057
+[19-Dec-2023 20:32:21 UTC] PHP Fatal error:  Uncaught Detection\Exception\MobileDetectException: No user-agent has been set. in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php:1369
+Stack trace:
+#0 /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/inc/cache/execute-cache.php(175): Detection\MobileDetect->isMobile()
+#1 /home2/abbeyeye/dryeyesummit.ca/wp-content/advanced-cache.php(17): include_once('/home2/abbeyeye...')
+#2 /home2/abbeyeye/dryeyesummit.ca/wp-settings.php(96): include('/home2/abbeyeye...')
+#3 /home2/abbeyeye/dryeyesummit.ca/wp-config.php(81): require_once('/home2/abbeyeye...')
+#4 /home2/abbeyeye/dryeyesummit.ca/wp-load.php(50): require_once('/home2/abbeyeye...')
+#5 /home2/abbeyeye/dryeyesummit.ca/wp-blog-header.php(13): require_once('/home2/abbeyeye...')
+#6 /home2/abbeyeye/dryeyesummit.ca/index.php(17): require('/home2/abbeyeye...')
+#7 {main}
+  thrown in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php on line 1369
+[19-Dec-2023 20:32:24 UTC] PHP Fatal error:  Uncaught Detection\Exception\MobileDetectException: No user-agent has been set. in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php:1369
+Stack trace:
+#0 /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/inc/cache/execute-cache.php(175): Detection\MobileDetect->isMobile()
+#1 /home2/abbeyeye/dryeyesummit.ca/wp-content/advanced-cache.php(17): include_once('/home2/abbeyeye...')
+#2 /home2/abbeyeye/dryeyesummit.ca/wp-settings.php(96): include('/home2/abbeyeye...')
+#3 /home2/abbeyeye/dryeyesummit.ca/wp-config.php(81): require_once('/home2/abbeyeye...')
+#4 /home2/abbeyeye/dryeyesummit.ca/wp-load.php(50): require_once('/home2/abbeyeye...')
+#5 /home2/abbeyeye/dryeyesummit.ca/wp-blog-header.php(13): require_once('/home2/abbeyeye...')
+#6 /home2/abbeyeye/dryeyesummit.ca/index.php(17): require('/home2/abbeyeye...')
+#7 {main}
+  thrown in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php on line 1369
+[19-Dec-2023 20:32:24 UTC] PHP Fatal error:  Uncaught Detection\Exception\MobileDetectException: No user-agent has been set. in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php:1369
+Stack trace:
+#0 /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/inc/cache/execute-cache.php(175): Detection\MobileDetect->isMobile()
+#1 /home2/abbeyeye/dryeyesummit.ca/wp-content/advanced-cache.php(17): include_once('/home2/abbeyeye...')
+#2 /home2/abbeyeye/dryeyesummit.ca/wp-settings.php(96): include('/home2/abbeyeye...')
+#3 /home2/abbeyeye/dryeyesummit.ca/wp-config.php(81): require_once('/home2/abbeyeye...')
+#4 /home2/abbeyeye/dryeyesummit.ca/wp-load.php(50): require_once('/home2/abbeyeye...')
+#5 /home2/abbeyeye/dryeyesummit.ca/wp-blog-header.php(13): require_once('/home2/abbeyeye...')
+#6 /home2/abbeyeye/dryeyesummit.ca/index.php(17): require('/home2/abbeyeye...')
+#7 {main}
+  thrown in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php on line 1369
+[19-Dec-2023 20:32:44 UTC] PHP Fatal error:  Uncaught Detection\Exception\MobileDetectException: No user-agent has been set. in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php:1369
+Stack trace:
+#0 /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/inc/cache/execute-cache.php(175): Detection\MobileDetect->isMobile()
+#1 /home2/abbeyeye/dryeyesummit.ca/wp-content/advanced-cache.php(17): include_once('/home2/abbeyeye...')
+#2 /home2/abbeyeye/dryeyesummit.ca/wp-settings.php(96): include('/home2/abbeyeye...')
+#3 /home2/abbeyeye/dryeyesummit.ca/wp-config.php(81): require_once('/home2/abbeyeye...')
+#4 /home2/abbeyeye/dryeyesummit.ca/wp-load.php(50): require_once('/home2/abbeyeye...')
+#5 /home2/abbeyeye/dryeyesummit.ca/wp-blog-header.php(13): require_once('/home2/abbeyeye...')
+#6 /home2/abbeyeye/dryeyesummit.ca/index.php(17): require('/home2/abbeyeye...')
+#7 {main}
+  thrown in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php on line 1369
+[19-Dec-2023 20:32:48 UTC] PHP Fatal error:  Uncaught Detection\Exception\MobileDetectException: No user-agent has been set. in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php:1369
+Stack trace:
+#0 /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/inc/cache/execute-cache.php(175): Detection\MobileDetect->isMobile()
+#1 /home2/abbeyeye/dryeyesummit.ca/wp-content/advanced-cache.php(17): include_once('/home2/abbeyeye...')
+#2 /home2/abbeyeye/dryeyesummit.ca/wp-settings.php(96): include('/home2/abbeyeye...')
+#3 /home2/abbeyeye/dryeyesummit.ca/wp-config.php(81): require_once('/home2/abbeyeye...')
+#4 /home2/abbeyeye/dryeyesummit.ca/wp-load.php(50): require_once('/home2/abbeyeye...')
+#5 /home2/abbeyeye/dryeyesummit.ca/wp-blog-header.php(13): require_once('/home2/abbeyeye...')
+#6 /home2/abbeyeye/dryeyesummit.ca/index.php(17): require('/home2/abbeyeye...')
+#7 {main}
+  thrown in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php on line 1369
+[19-Dec-2023 20:32:48 UTC] PHP Fatal error:  Uncaught Detection\Exception\MobileDetectException: No user-agent has been set. in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php:1369
+Stack trace:
+#0 /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/inc/cache/execute-cache.php(175): Detection\MobileDetect->isMobile()
+#1 /home2/abbeyeye/dryeyesummit.ca/wp-content/advanced-cache.php(17): include_once('/home2/abbeyeye...')
+#2 /home2/abbeyeye/dryeyesummit.ca/wp-settings.php(96): include('/home2/abbeyeye...')
+#3 /home2/abbeyeye/dryeyesummit.ca/wp-config.php(81): require_once('/home2/abbeyeye...')
+#4 /home2/abbeyeye/dryeyesummit.ca/wp-load.php(50): require_once('/home2/abbeyeye...')
+#5 /home2/abbeyeye/dryeyesummit.ca/wp-blog-header.php(13): require_once('/home2/abbeyeye...')
+#6 /home2/abbeyeye/dryeyesummit.ca/index.php(17): require('/home2/abbeyeye...')
+#7 {main}
+  thrown in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php on line 1369
+[19-Dec-2023 20:32:49 UTC] PHP Fatal error:  Uncaught Detection\Exception\MobileDetectException: No user-agent has been set. in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php:1369
+Stack trace:
+#0 /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/inc/cache/execute-cache.php(175): Detection\MobileDetect->isMobile()
+#1 /home2/abbeyeye/dryeyesummit.ca/wp-content/advanced-cache.php(17): include_once('/home2/abbeyeye...')
+#2 /home2/abbeyeye/dryeyesummit.ca/wp-settings.php(96): include('/home2/abbeyeye...')
+#3 /home2/abbeyeye/dryeyesummit.ca/wp-config.php(81): require_once('/home2/abbeyeye...')
+#4 /home2/abbeyeye/dryeyesummit.ca/wp-load.php(50): require_once('/home2/abbeyeye...')
+#5 /home2/abbeyeye/dryeyesummit.ca/wp-blog-header.php(13): require_once('/home2/abbeyeye...')
+#6 /home2/abbeyeye/dryeyesummit.ca/index.php(17): require('/home2/abbeyeye...')
+#7 {main}
+  thrown in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php on line 1369
+[19-Dec-2023 20:32:49 UTC] PHP Fatal error:  Uncaught Detection\Exception\MobileDetectException: No user-agent has been set. in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php:1369
+Stack trace:
+#0 /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/inc/cache/execute-cache.php(175): Detection\MobileDetect->isMobile()
+#1 /home2/abbeyeye/dryeyesummit.ca/wp-content/advanced-cache.php(17): include_once('/home2/abbeyeye...')
+#2 /home2/abbeyeye/dryeyesummit.ca/wp-settings.php(96): include('/home2/abbeyeye...')
+#3 /home2/abbeyeye/dryeyesummit.ca/wp-config.php(81): require_once('/home2/abbeyeye...')
+#4 /home2/abbeyeye/dryeyesummit.ca/wp-load.php(50): require_once('/home2/abbeyeye...')
+#5 /home2/abbeyeye/dryeyesummit.ca/wp-blog-header.php(13): require_once('/home2/abbeyeye...')
+#6 /home2/abbeyeye/dryeyesummit.ca/index.php(17): require('/home2/abbeyeye...')
+#7 {main}
+  thrown in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php on line 1369
+[19-Dec-2023 20:32:49 UTC] PHP Fatal error:  Uncaught Detection\Exception\MobileDetectException: No user-agent has been set. in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php:1369
+Stack trace:
+#0 /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/inc/cache/execute-cache.php(175): Detection\MobileDetect->isMobile()
+#1 /home2/abbeyeye/dryeyesummit.ca/wp-content/advanced-cache.php(17): include_once('/home2/abbeyeye...')
+#2 /home2/abbeyeye/dryeyesummit.ca/wp-settings.php(96): include('/home2/abbeyeye...')
+#3 /home2/abbeyeye/dryeyesummit.ca/wp-config.php(81): require_once('/home2/abbeyeye...')
+#4 /home2/abbeyeye/dryeyesummit.ca/wp-load.php(50): require_once('/home2/abbeyeye...')
+#5 /home2/abbeyeye/dryeyesummit.ca/wp-blog-header.php(13): require_once('/home2/abbeyeye...')
+#6 /home2/abbeyeye/dryeyesummit.ca/index.php(17): require('/home2/abbeyeye...')
+#7 {main}
+  thrown in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php on line 1369
+[19-Dec-2023 20:32:49 UTC] PHP Fatal error:  Uncaught Detection\Exception\MobileDetectException: No user-agent has been set. in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php:1369
+Stack trace:
+#0 /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/inc/cache/execute-cache.php(175): Detection\MobileDetect->isMobile()
+#1 /home2/abbeyeye/dryeyesummit.ca/wp-content/advanced-cache.php(17): include_once('/home2/abbeyeye...')
+#2 /home2/abbeyeye/dryeyesummit.ca/wp-settings.php(96): include('/home2/abbeyeye...')
+#3 /home2/abbeyeye/dryeyesummit.ca/wp-config.php(81): require_once('/home2/abbeyeye...')
+#4 /home2/abbeyeye/dryeyesummit.ca/wp-load.php(50): require_once('/home2/abbeyeye...')
+#5 /home2/abbeyeye/dryeyesummit.ca/wp-blog-header.php(13): require_once('/home2/abbeyeye...')
+#6 /home2/abbeyeye/dryeyesummit.ca/index.php(17): require('/home2/abbeyeye...')
+#7 {main}
+  thrown in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php on line 1369
+[19-Dec-2023 20:32:49 UTC] PHP Fatal error:  Uncaught Detection\Exception\MobileDetectException: No user-agent has been set. in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php:1369
+Stack trace:
+#0 /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/inc/cache/execute-cache.php(175): Detection\MobileDetect->isMobile()
+#1 /home2/abbeyeye/dryeyesummit.ca/wp-content/advanced-cache.php(17): include_once('/home2/abbeyeye...')
+#2 /home2/abbeyeye/dryeyesummit.ca/wp-settings.php(96): include('/home2/abbeyeye...')
+#3 /home2/abbeyeye/dryeyesummit.ca/wp-config.php(81): require_once('/home2/abbeyeye...')
+#4 /home2/abbeyeye/dryeyesummit.ca/wp-load.php(50): require_once('/home2/abbeyeye...')
+#5 /home2/abbeyeye/dryeyesummit.ca/wp-blog-header.php(13): require_once('/home2/abbeyeye...')
+#6 /home2/abbeyeye/dryeyesummit.ca/index.php(17): require('/home2/abbeyeye...')
+#7 {main}
+  thrown in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php on line 1369
+[19-Dec-2023 20:32:51 UTC] PHP Fatal error:  Uncaught Detection\Exception\MobileDetectException: No user-agent has been set. in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php:1369
+Stack trace:
+#0 /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/inc/cache/execute-cache.php(175): Detection\MobileDetect->isMobile()
+#1 /home2/abbeyeye/dryeyesummit.ca/wp-content/advanced-cache.php(17): include_once('/home2/abbeyeye...')
+#2 /home2/abbeyeye/dryeyesummit.ca/wp-settings.php(96): include('/home2/abbeyeye...')
+#3 /home2/abbeyeye/dryeyesummit.ca/wp-config.php(81): require_once('/home2/abbeyeye...')
+#4 /home2/abbeyeye/dryeyesummit.ca/wp-load.php(50): require_once('/home2/abbeyeye...')
+#5 /home2/abbeyeye/dryeyesummit.ca/wp-blog-header.php(13): require_once('/home2/abbeyeye...')
+#6 /home2/abbeyeye/dryeyesummit.ca/index.php(17): require('/home2/abbeyeye...')
+#7 {main}
+  thrown in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php on line 1369
+[19-Dec-2023 20:32:51 UTC] PHP Fatal error:  Uncaught Detection\Exception\MobileDetectException: No user-agent has been set. in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php:1369
+Stack trace:
+#0 /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/inc/cache/execute-cache.php(175): Detection\MobileDetect->isMobile()
+#1 /home2/abbeyeye/dryeyesummit.ca/wp-content/advanced-cache.php(17): include_once('/home2/abbeyeye...')
+#2 /home2/abbeyeye/dryeyesummit.ca/wp-settings.php(96): include('/home2/abbeyeye...')
+#3 /home2/abbeyeye/dryeyesummit.ca/wp-config.php(81): require_once('/home2/abbeyeye...')
+#4 /home2/abbeyeye/dryeyesummit.ca/wp-load.php(50): require_once('/home2/abbeyeye...')
+#5 /home2/abbeyeye/dryeyesummit.ca/wp-blog-header.php(13): require_once('/home2/abbeyeye...')
+#6 /home2/abbeyeye/dryeyesummit.ca/index.php(17): require('/home2/abbeyeye...')
+#7 {main}
+  thrown in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php on line 1369
+[19-Dec-2023 20:34:03 UTC] PHP Fatal error:  Uncaught Detection\Exception\MobileDetectException: No user-agent has been set. in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php:1369
+Stack trace:
+#0 /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/inc/cache/execute-cache.php(175): Detection\MobileDetect->isMobile()
+#1 /home2/abbeyeye/dryeyesummit.ca/wp-content/advanced-cache.php(17): include_once('/home2/abbeyeye...')
+#2 /home2/abbeyeye/dryeyesummit.ca/wp-settings.php(96): include('/home2/abbeyeye...')
+#3 /home2/abbeyeye/dryeyesummit.ca/wp-config.php(81): require_once('/home2/abbeyeye...')
+#4 /home2/abbeyeye/dryeyesummit.ca/wp-load.php(50): require_once('/home2/abbeyeye...')
+#5 /home2/abbeyeye/dryeyesummit.ca/wp-blog-header.php(13): require_once('/home2/abbeyeye...')
+#6 /home2/abbeyeye/dryeyesummit.ca/index.php(17): require('/home2/abbeyeye...')
+#7 {main}
+  thrown in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php on line 1369
+[19-Dec-2023 20:34:06 UTC] PHP Fatal error:  Uncaught Detection\Exception\MobileDetectException: No user-agent has been set. in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php:1369
+Stack trace:
+#0 /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/inc/cache/execute-cache.php(175): Detection\MobileDetect->isMobile()
+#1 /home2/abbeyeye/dryeyesummit.ca/wp-content/advanced-cache.php(17): include_once('/home2/abbeyeye...')
+#2 /home2/abbeyeye/dryeyesummit.ca/wp-settings.php(96): include('/home2/abbeyeye...')
+#3 /home2/abbeyeye/dryeyesummit.ca/wp-config.php(81): require_once('/home2/abbeyeye...')
+#4 /home2/abbeyeye/dryeyesummit.ca/wp-load.php(50): require_once('/home2/abbeyeye...')
+#5 /home2/abbeyeye/dryeyesummit.ca/wp-blog-header.php(13): require_once('/home2/abbeyeye...')
+#6 /home2/abbeyeye/dryeyesummit.ca/index.php(17): require('/home2/abbeyeye...')
+#7 {main}
+  thrown in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php on line 1369
+[19-Dec-2023 20:34:06 UTC] PHP Fatal error:  Uncaught Detection\Exception\MobileDetectException: No user-agent has been set. in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php:1369
+Stack trace:
+#0 /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/inc/cache/execute-cache.php(175): Detection\MobileDetect->isMobile()
+#1 /home2/abbeyeye/dryeyesummit.ca/wp-content/advanced-cache.php(17): include_once('/home2/abbeyeye...')
+#2 /home2/abbeyeye/dryeyesummit.ca/wp-settings.php(96): include('/home2/abbeyeye...')
+#3 /home2/abbeyeye/dryeyesummit.ca/wp-config.php(81): require_once('/home2/abbeyeye...')
+#4 /home2/abbeyeye/dryeyesummit.ca/wp-load.php(50): require_once('/home2/abbeyeye...')
+#5 /home2/abbeyeye/dryeyesummit.ca/wp-blog-header.php(13): require_once('/home2/abbeyeye...')
+#6 /home2/abbeyeye/dryeyesummit.ca/index.php(17): require('/home2/abbeyeye...')
+#7 {main}
+  thrown in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php on line 1369
+[19-Dec-2023 20:34:32 UTC] PHP Fatal error:  Uncaught Detection\Exception\MobileDetectException: No user-agent has been set. in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php:1369
+Stack trace:
+#0 /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/inc/cache/execute-cache.php(175): Detection\MobileDetect->isMobile()
+#1 /home2/abbeyeye/dryeyesummit.ca/wp-content/advanced-cache.php(17): include_once('/home2/abbeyeye...')
+#2 /home2/abbeyeye/dryeyesummit.ca/wp-settings.php(96): include('/home2/abbeyeye...')
+#3 /home2/abbeyeye/dryeyesummit.ca/wp-config.php(81): require_once('/home2/abbeyeye...')
+#4 /home2/abbeyeye/dryeyesummit.ca/wp-load.php(50): require_once('/home2/abbeyeye...')
+#5 /home2/abbeyeye/dryeyesummit.ca/wp-blog-header.php(13): require_once('/home2/abbeyeye...')
+#6 /home2/abbeyeye/dryeyesummit.ca/index.php(17): require('/home2/abbeyeye...')
+#7 {main}
+  thrown in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php on line 1369
+[19-Dec-2023 20:34:36 UTC] PHP Fatal error:  Uncaught Detection\Exception\MobileDetectException: No user-agent has been set. in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php:1369
+Stack trace:
+#0 /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/inc/cache/execute-cache.php(175): Detection\MobileDetect->isMobile()
+#1 /home2/abbeyeye/dryeyesummit.ca/wp-content/advanced-cache.php(17): include_once('/home2/abbeyeye...')
+#2 /home2/abbeyeye/dryeyesummit.ca/wp-settings.php(96): include('/home2/abbeyeye...')
+#3 /home2/abbeyeye/dryeyesummit.ca/wp-config.php(81): require_once('/home2/abbeyeye...')
+#4 /home2/abbeyeye/dryeyesummit.ca/wp-load.php(50): require_once('/home2/abbeyeye...')
+#5 /home2/abbeyeye/dryeyesummit.ca/wp-blog-header.php(13): require_once('/home2/abbeyeye...')
+#6 /home2/abbeyeye/dryeyesummit.ca/index.php(17): require('/home2/abbeyeye...')
+#7 {main}
+  thrown in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php on line 1369
+[19-Dec-2023 20:34:36 UTC] PHP Fatal error:  Uncaught Detection\Exception\MobileDetectException: No user-agent has been set. in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php:1369
+Stack trace:
+#0 /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/inc/cache/execute-cache.php(175): Detection\MobileDetect->isMobile()
+#1 /home2/abbeyeye/dryeyesummit.ca/wp-content/advanced-cache.php(17): include_once('/home2/abbeyeye...')
+#2 /home2/abbeyeye/dryeyesummit.ca/wp-settings.php(96): include('/home2/abbeyeye...')
+#3 /home2/abbeyeye/dryeyesummit.ca/wp-config.php(81): require_once('/home2/abbeyeye...')
+#4 /home2/abbeyeye/dryeyesummit.ca/wp-load.php(50): require_once('/home2/abbeyeye...')
+#5 /home2/abbeyeye/dryeyesummit.ca/wp-blog-header.php(13): require_once('/home2/abbeyeye...')
+#6 /home2/abbeyeye/dryeyesummit.ca/index.php(17): require('/home2/abbeyeye...')
+#7 {main}
+  thrown in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php on line 1369
+[19-Dec-2023 20:34:37 UTC] PHP Fatal error:  Uncaught Detection\Exception\MobileDetectException: No user-agent has been set. in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php:1369
+Stack trace:
+#0 /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/inc/cache/execute-cache.php(175): Detection\MobileDetect->isMobile()
+#1 /home2/abbeyeye/dryeyesummit.ca/wp-content/advanced-cache.php(17): include_once('/home2/abbeyeye...')
+#2 /home2/abbeyeye/dryeyesummit.ca/wp-settings.php(96): include('/home2/abbeyeye...')
+#3 /home2/abbeyeye/dryeyesummit.ca/wp-config.php(81): require_once('/home2/abbeyeye...')
+#4 /home2/abbeyeye/dryeyesummit.ca/wp-load.php(50): require_once('/home2/abbeyeye...')
+#5 /home2/abbeyeye/dryeyesummit.ca/wp-blog-header.php(13): require_once('/home2/abbeyeye...')
+#6 /home2/abbeyeye/dryeyesummit.ca/index.php(17): require('/home2/abbeyeye...')
+#7 {main}
+  thrown in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php on line 1369
+[19-Dec-2023 20:34:37 UTC] PHP Fatal error:  Uncaught Detection\Exception\MobileDetectException: No user-agent has been set. in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php:1369
+Stack trace:
+#0 /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/inc/cache/execute-cache.php(175): Detection\MobileDetect->isMobile()
+#1 /home2/abbeyeye/dryeyesummit.ca/wp-content/advanced-cache.php(17): include_once('/home2/abbeyeye...')
+#2 /home2/abbeyeye/dryeyesummit.ca/wp-settings.php(96): include('/home2/abbeyeye...')
+#3 /home2/abbeyeye/dryeyesummit.ca/wp-config.php(81): require_once('/home2/abbeyeye...')
+#4 /home2/abbeyeye/dryeyesummit.ca/wp-load.php(50): require_once('/home2/abbeyeye...')
+#5 /home2/abbeyeye/dryeyesummit.ca/wp-blog-header.php(13): require_once('/home2/abbeyeye...')
+#6 /home2/abbeyeye/dryeyesummit.ca/index.php(17): require('/home2/abbeyeye...')
+#7 {main}
+  thrown in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php on line 1369
+[19-Dec-2023 20:34:37 UTC] PHP Fatal error:  Uncaught Detection\Exception\MobileDetectException: No user-agent has been set. in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php:1369
+Stack trace:
+#0 /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/inc/cache/execute-cache.php(175): Detection\MobileDetect->isMobile()
+#1 /home2/abbeyeye/dryeyesummit.ca/wp-content/advanced-cache.php(17): include_once('/home2/abbeyeye...')
+#2 /home2/abbeyeye/dryeyesummit.ca/wp-settings.php(96): include('/home2/abbeyeye...')
+#3 /home2/abbeyeye/dryeyesummit.ca/wp-config.php(81): require_once('/home2/abbeyeye...')
+#4 /home2/abbeyeye/dryeyesummit.ca/wp-load.php(50): require_once('/home2/abbeyeye...')
+#5 /home2/abbeyeye/dryeyesummit.ca/wp-blog-header.php(13): require_once('/home2/abbeyeye...')
+#6 /home2/abbeyeye/dryeyesummit.ca/index.php(17): require('/home2/abbeyeye...')
+#7 {main}
+  thrown in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php on line 1369
+[19-Dec-2023 20:34:37 UTC] PHP Fatal error:  Uncaught Detection\Exception\MobileDetectException: No user-agent has been set. in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php:1369
+Stack trace:
+#0 /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/inc/cache/execute-cache.php(175): Detection\MobileDetect->isMobile()
+#1 /home2/abbeyeye/dryeyesummit.ca/wp-content/advanced-cache.php(17): include_once('/home2/abbeyeye...')
+#2 /home2/abbeyeye/dryeyesummit.ca/wp-settings.php(96): include('/home2/abbeyeye...')
+#3 /home2/abbeyeye/dryeyesummit.ca/wp-config.php(81): require_once('/home2/abbeyeye...')
+#4 /home2/abbeyeye/dryeyesummit.ca/wp-load.php(50): require_once('/home2/abbeyeye...')
+#5 /home2/abbeyeye/dryeyesummit.ca/wp-blog-header.php(13): require_once('/home2/abbeyeye...')
+#6 /home2/abbeyeye/dryeyesummit.ca/index.php(17): require('/home2/abbeyeye...')
+#7 {main}
+  thrown in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php on line 1369
+[19-Dec-2023 20:34:37 UTC] PHP Fatal error:  Uncaught Detection\Exception\MobileDetectException: No user-agent has been set. in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php:1369
+Stack trace:
+#0 /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/inc/cache/execute-cache.php(175): Detection\MobileDetect->isMobile()
+#1 /home2/abbeyeye/dryeyesummit.ca/wp-content/advanced-cache.php(17): include_once('/home2/abbeyeye...')
+#2 /home2/abbeyeye/dryeyesummit.ca/wp-settings.php(96): include('/home2/abbeyeye...')
+#3 /home2/abbeyeye/dryeyesummit.ca/wp-config.php(81): require_once('/home2/abbeyeye...')
+#4 /home2/abbeyeye/dryeyesummit.ca/wp-load.php(50): require_once('/home2/abbeyeye...')
+#5 /home2/abbeyeye/dryeyesummit.ca/wp-blog-header.php(13): require_once('/home2/abbeyeye...')
+#6 /home2/abbeyeye/dryeyesummit.ca/index.php(17): require('/home2/abbeyeye...')
+#7 {main}
+  thrown in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php on line 1369
+[19-Dec-2023 20:34:39 UTC] PHP Fatal error:  Uncaught Detection\Exception\MobileDetectException: No user-agent has been set. in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php:1369
+Stack trace:
+#0 /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/inc/cache/execute-cache.php(175): Detection\MobileDetect->isMobile()
+#1 /home2/abbeyeye/dryeyesummit.ca/wp-content/advanced-cache.php(17): include_once('/home2/abbeyeye...')
+#2 /home2/abbeyeye/dryeyesummit.ca/wp-settings.php(96): include('/home2/abbeyeye...')
+#3 /home2/abbeyeye/dryeyesummit.ca/wp-config.php(81): require_once('/home2/abbeyeye...')
+#4 /home2/abbeyeye/dryeyesummit.ca/wp-load.php(50): require_once('/home2/abbeyeye...')
+#5 /home2/abbeyeye/dryeyesummit.ca/wp-blog-header.php(13): require_once('/home2/abbeyeye...')
+#6 /home2/abbeyeye/dryeyesummit.ca/index.php(17): require('/home2/abbeyeye...')
+#7 {main}
+  thrown in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php on line 1369
+[19-Dec-2023 20:34:39 UTC] PHP Fatal error:  Uncaught Detection\Exception\MobileDetectException: No user-agent has been set. in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php:1369
+Stack trace:
+#0 /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/inc/cache/execute-cache.php(175): Detection\MobileDetect->isMobile()
+#1 /home2/abbeyeye/dryeyesummit.ca/wp-content/advanced-cache.php(17): include_once('/home2/abbeyeye...')
+#2 /home2/abbeyeye/dryeyesummit.ca/wp-settings.php(96): include('/home2/abbeyeye...')
+#3 /home2/abbeyeye/dryeyesummit.ca/wp-config.php(81): require_once('/home2/abbeyeye...')
+#4 /home2/abbeyeye/dryeyesummit.ca/wp-load.php(50): require_once('/home2/abbeyeye...')
+#5 /home2/abbeyeye/dryeyesummit.ca/wp-blog-header.php(13): require_once('/home2/abbeyeye...')
+#6 /home2/abbeyeye/dryeyesummit.ca/index.php(17): require('/home2/abbeyeye...')
+#7 {main}
+  thrown in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php on line 1369
+[19-Dec-2023 20:44:39 UTC] PHP Warning:  ftp_nb_fput(): php_connect_nonb() failed: Operation now in progress (115) in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/updraftplus/addons/sftp.php on line 1057
+[19-Dec-2023 20:44:39 UTC] PHP Warning:  ftp_nb_fput(): WordPress Backup Folder/Dry Eye Summit/backup_2023-12-19-1925_Dry_Eye_Summit_a2fc67834d41-plugins.zip: No such file or directory. in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/updraftplus/addons/sftp.php on line 1057
+[19-Dec-2023 20:44:40 UTC] PHP Warning:  ftp_nb_fput(): php_connect_nonb() failed: Operation now in progress (115) in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/updraftplus/addons/sftp.php on line 1057
+[19-Dec-2023 20:44:40 UTC] PHP Warning:  ftp_nb_fput(): Entering Passive Mode (192,168,1,252,217,239) in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/updraftplus/addons/sftp.php on line 1057
+[19-Dec-2023 23:23:00 UTC] PHP Fatal error:  Uncaught Detection\Exception\MobileDetectException: No user-agent has been set. in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php:1369
+Stack trace:
+#0 /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/inc/cache/execute-cache.php(175): Detection\MobileDetect->isMobile()
+#1 /home2/abbeyeye/dryeyesummit.ca/wp-content/advanced-cache.php(17): include_once('/home2/abbeyeye...')
+#2 /home2/abbeyeye/dryeyesummit.ca/wp-settings.php(96): include('/home2/abbeyeye...')
+#3 /home2/abbeyeye/dryeyesummit.ca/wp-config.php(81): require_once('/home2/abbeyeye...')
+#4 /home2/abbeyeye/dryeyesummit.ca/wp-load.php(50): require_once('/home2/abbeyeye...')
+#5 /home2/abbeyeye/dryeyesummit.ca/wp-blog-header.php(13): require_once('/home2/abbeyeye...')
+#6 /home2/abbeyeye/dryeyesummit.ca/index.php(17): require('/home2/abbeyeye...')
+#7 {main}
+  thrown in /home2/abbeyeye/dryeyesummit.ca/wp-content/plugins/breeze/vendor-extra/mobiledetect/php8/vendor/mobiledetect/mobiledetectlib/src/MobileDetect.php on line 1369

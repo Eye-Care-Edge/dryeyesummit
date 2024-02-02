@@ -1,0 +1,740 @@
+0000.001 (0) Opened log file at time: Tue, 19 Dec 2023 07:30:04 +0000 on https://dryeyesummit.ca
+0000.004 (0) UpdraftPlus WordPress backup plugin (https://updraftplus.com): 2.23.10.26 WP: 6.4.2 PHP: 8.0.30 (fpm-fcgi, Linux 518583.cloudwaysapps.com 4.19.0-21-amd64 #1 SMP Debian 4.19.249-2 (2022-06-30) x86_64) MySQL: 10.4.20-MariaDB-1:10.4.20+maria~buster-log (max packet size=134217728) WPLANG: en_US Server: Apache/2.4.58 (Debian) safe_mode: 0 max_execution_time: 900 memory_limit: 256M (used: 73.7M | 76M) multisite: N openssl: OpenSSL 1.1.1n  15 Mar 2022 mcrypt: N LANG:  ZipArchive::addFile: Y
+0000.005 (0) Free space on disk containing Updraft's temporary directory: 5608.1 MB
+0000.007 (0) Deleting old log file: log.4c9c5968d62a.txt
+0000.009 (0) Tasks: Backup files: 1 (schedule: weekly) Backup DB: 1 (schedule: weekly)
+0000.013 (0) Requesting semaphore lock (fd) (apparently not via scheduler)
+0000.016 (0) Set semaphore last lock (fd) time to 2023-12-19 07:30:04
+0000.018 (0) Semaphore lock (fd) complete
+0000.021 (0) Backup run: resumption=0, nonce=c5885fc162b2, file_nonce=c5885fc162b2 begun at=1702971004 (0s ago), job type=backup, label=Automatic backup before update caused by entities (themes)
+0000.022 (0) A resumption will be scheduled for the cloud backup stage
+0000.023 (0) Scheduling a resumption (1) after 300 seconds (1702971304) in case this run gets aborted
+0000.033 (0) Checking if we have a zip executable available
+0000.035 (0) Creation of backups of directories: beginning
+0000.036 (0) No backup of plugins: excluded by user's options
+0000.038 (0) Beginning creation of dump of themes (split every: 400 MB)
+0000.056 (0) Total entities for the zip file: 142 directories, 720 files (0 skipped as non-modified), 11.2 MB
+0000.060 (0) Zip: backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-themes.zip.tmp: 100 files added (on-disk size: 0 KB)
+0000.063 (0) Zip: backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-themes.zip.tmp: 200 files added (on-disk size: 0 KB)
+0000.065 (0) Zip: backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-themes.zip.tmp: 300 files added (on-disk size: 0 KB)
+0000.068 (0) Zip: backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-themes.zip.tmp: 400 files added (on-disk size: 0 KB)
+0000.070 (0) Zip: backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-themes.zip.tmp: 500 files added (on-disk size: 0 KB)
+0000.073 (0) Zip: backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-themes.zip.tmp: 600 files added (on-disk size: 0 KB)
+0000.075 (0) Zip: backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-themes.zip.tmp: 700 files added (on-disk size: 0 KB)
+0000.696 (0) Creating zip file manifest (backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-themes.zip.list-temp.tmp)
+0000.700 (0) Successfully created zip file manifest (size: 50080)
+0000.772 (0) Created themes zip (0) - 5149.6 KB in 0.7 s (7036.5 KB/s) (sha1: 46cc1670e0dab5e2682fff508ac923662d78deec, sha256: 94788dfa836b46833db83a7e68332185ef09690b4b5c86b6f3f633c21e60053b)
+0000.776 (0) Cloud backup selection (1/1): ftp with instance (1/1) (last)
+0000.776 (0) Beginning dispatch of backup to remote (ftp) (instance identifier s-7a6419798e832e354e3faa585cf46ab8)
+0001.712 (0) FTP: upload attempt: backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-themes.zip -> ftp://jeff@goodhewhome.synology.me/WordPress Backup Folder/Dry Eye Summit/backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-themes.zip
+0061.756 (0) PHP event: code E_WARNING: ftp_nb_fput(): php_connect_nonb() failed: Operation now in progress (115) (line 1057, wp-content/plugins/updraftplus/addons/sftp.php)
+0061.759 (0) PHP event: code E_WARNING: ftp_nb_fput(): Type set to I. (line 1057, wp-content/plugins/updraftplus/addons/sftp.php)
+0061.760 (0) FTP upload: error (0)
+0061.761 (0) FTP: ERROR: FTP upload failed
+0061.762 (0) An error condition has occurred for the first time during this job
+0061.789 (0) No backup of uploads: excluded by user's options
+0061.790 (0) No backup of wpcore: excluded by user's options
+0061.791 (0) No backup of others: excluded by user's options
+0061.791 (0) No backup of more: excluded by user's options
+0061.795 (0) Saving backup status to database (elements: 2)
+0061.803 (0) Beginning creation of database dump (WordPress DB)
+0061.804 (0) SQL compatibility mode is: ERROR_FOR_DIVISION_BY_ZERO,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION
+0061.874 (0) Table wp_options: Total expected rows (via COUNT): 735
+0061.992 (0) Table wp_options: Rows added in this batch (next record: 431608): 732 (uncompressed bytes in this segment=2361280) in 0.18 seconds
+0061.996 (0) Table wp_options: finishing file(s) (2, 216.9 KB)
+0062.000 (0) Table wp_users: Total expected rows (via COUNT): 26
+0062.002 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0062.004 (0) Table wp_users: Rows added in this batch (next record: 26): 26 (uncompressed bytes in this segment=5526) in 0.00 seconds
+0062.007 (0) Table wp_users: finishing file(s) (2, 2.3 KB)
+0062.012 (0) Table wp_usermeta: Total expected rows (via COUNT): 670
+0062.014 (0) Table is relatively small; fetch_rows will thus be: 500 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0062.019 (0) Table wp_usermeta: Rows added in this batch (next record: 1496): 670 (uncompressed bytes in this segment=34433) in 0.01 seconds
+0062.023 (0) Table wp_usermeta: finishing file(s) (2, 8.3 KB)
+0062.027 (0) Table wp_actionscheduler_actions: Total expected rows (via COUNT): 101
+0062.029 (0) Table is relatively small; fetch_rows will thus be: 200 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0062.033 (0) Table wp_actionscheduler_actions: Rows added in this batch (next record: 4963): 101 (uncompressed bytes in this segment=45512) in 0.01 seconds
+0062.037 (0) Table wp_actionscheduler_actions: finishing file(s) (2, 4.2 KB)
+0062.040 (0) Table wp_actionscheduler_claims: Total expected rows (via COUNT): 0
+0062.042 (0) Table wp_actionscheduler_claims: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=633) in 0.00 seconds
+0062.044 (0) Table wp_actionscheduler_claims: finishing file(s) (2, 0.4 KB)
+0062.048 (0) Table wp_actionscheduler_groups: Total expected rows (via COUNT): 9
+0062.048 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0062.051 (0) Table wp_actionscheduler_groups: Rows added in this batch (next record: 9): 9 (uncompressed bytes in this segment=900) in 0.00 seconds
+0062.055 (0) Table wp_actionscheduler_groups: finishing file(s) (2, 0.5 KB)
+0062.057 (0) Table wp_actionscheduler_logs: Total expected rows (via COUNT): 536
+0062.063 (0) Table wp_actionscheduler_logs: Rows added in this batch (next record: 13897): 536 (uncompressed bytes in this segment=48312) in 0.01 seconds
+0062.067 (0) Table wp_actionscheduler_logs: finishing file(s) (2, 5.8 KB)
+0062.071 (0) Table wp_commentmeta: Total expected rows (via COUNT): 0
+0062.073 (0) Table wp_commentmeta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=702) in 0.00 seconds
+0062.076 (0) Table wp_commentmeta: finishing file(s) (2, 0.4 KB)
+0062.079 (0) Table wp_comments: Total expected rows (approximate): 4513
+0062.140 (0) Table wp_comments: Rows added in this batch (next record: 4820): 4608 (uncompressed bytes in this segment=1069206) in 0.06 seconds
+0062.143 (0) Table wp_comments: finishing file(s) (2, 83.7 KB)
+0062.146 (0) Table wp_kbp_countdown_entry: Total expected rows (via COUNT): 0
+0062.148 (0) Table wp_kbp_countdown_entry: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=915) in 0.00 seconds
+0062.151 (0) Table wp_kbp_countdown_entry: finishing file(s) (2, 0.4 KB)
+0062.154 (0) Table wp_kbp_form_entry: Total expected rows (via COUNT): 0
+0062.156 (0) Table wp_kbp_form_entry: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1110) in 0.00 seconds
+0062.159 (0) Table wp_kbp_form_entry: finishing file(s) (2, 0.4 KB)
+0062.163 (0) Table wp_kbp_form_entrymeta: Total expected rows (via COUNT): 0
+0062.165 (0) Table wp_kbp_form_entrymeta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=745) in 0.00 seconds
+0062.168 (0) Table wp_kbp_form_entrymeta: finishing file(s) (2, 0.4 KB)
+0062.172 (0) Table wp_links: Total expected rows (via COUNT): 0
+0062.174 (0) Table wp_links: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1266) in 0.00 seconds
+0062.176 (0) Table wp_links: finishing file(s) (2, 0.5 KB)
+0062.230 (0) Table wp_postmeta: Total expected rows (approximate): 94962
+0062.923 (0) Table wp_postmeta: Rows added in this batch (next record: 108943): 99578 (uncompressed bytes in this segment=8523397) in 0.74 seconds
+0062.928 (0) Table wp_postmeta: finishing file(s) (2, 1110.5 KB)
+0063.671 (0) Table wp_posts: Total expected rows (approximate): 3549
+0064.362 (0) Table wp_posts: Rows added in this batch (next record: 4721): 3532 (uncompressed bytes in this segment=31464705) in 1.43 seconds
+0064.367 (0) Table wp_posts: finishing file(s) (2, 2158 KB)
+0064.370 (0) Table wp_term_relationships: Total expected rows (approximate): 102
+0064.373 (0) Table wp_term_relationships: Rows added in this batch (next record: 100000): 102 (uncompressed bytes in this segment=2264) in 0.00 seconds
+0064.375 (0) Table wp_term_relationships: finishing file(s) (2, 0.7 KB)
+0064.380 (0) Table wp_term_taxonomy: Total expected rows (via COUNT): 23
+0064.381 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0064.383 (0) Table wp_term_taxonomy: Rows added in this batch (next record: 25): 23 (uncompressed bytes in this segment=1938) in 0.01 seconds
+0064.387 (0) Table wp_term_taxonomy: finishing file(s) (2, 0.8 KB)
+0064.392 (0) Table wp_termmeta: Total expected rows (via COUNT): 13
+0064.393 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0064.395 (0) Table wp_termmeta: Rows added in this batch (next record: 19): 13 (uncompressed bytes in this segment=1150) in 0.00 seconds
+0064.398 (0) Table wp_termmeta: finishing file(s) (2, 0.6 KB)
+0064.401 (0) Table wp_terms: Total expected rows (via COUNT): 23
+0064.403 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0064.404 (0) Table wp_terms: Rows added in this batch (next record: 25): 23 (uncompressed bytes in this segment=1668) in 0.00 seconds
+0064.407 (0) Table wp_terms: finishing file(s) (2, 0.7 KB)
+0064.411 (0) Table wp_wc_category_lookup: Total expected rows (approximate): 3
+0064.414 (0) Table wp_wc_category_lookup: Rows added in this batch (next record: 1000): 3 (uncompressed bytes in this segment=607) in 0.00 seconds
+0064.416 (0) Table wp_wc_category_lookup: finishing file(s) (2, 0.4 KB)
+0064.421 (0) Table wp_wc_product_meta_lookup: Total expected rows (via COUNT): 24
+0064.423 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0064.425 (0) Table wp_wc_product_meta_lookup: Rows added in this batch (next record: 4512): 24 (uncompressed bytes in this segment=3692) in 0.01 seconds
+0064.428 (0) Table wp_wc_product_meta_lookup: finishing file(s) (2, 0.8 KB)
+0064.432 (0) Table wp_wc_reserved_stock: Total expected rows (approximate): 1
+0064.434 (0) Table wp_wc_reserved_stock: Rows added in this batch (next record: 1000): 1 (uncompressed bytes in this segment=765) in 0.00 seconds
+0064.436 (0) Table wp_wc_reserved_stock: finishing file(s) (2, 0.4 KB)
+0064.440 (0) Table wp_wc_tax_rate_classes: Total expected rows (via COUNT): 2
+0064.441 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0064.443 (0) Table wp_wc_tax_rate_classes: Rows added in this batch (next record: 2): 2 (uncompressed bytes in this segment=800) in 0.00 seconds
+0064.446 (0) Table wp_wc_tax_rate_classes: finishing file(s) (2, 0.4 KB)
+0064.460 (0) Table wp_woocommerce_order_itemmeta: Total expected rows (approximate): 18988
+0064.554 (0) Table wp_woocommerce_order_itemmeta: Rows added in this batch (next record: 20546): 19299 (uncompressed bytes in this segment=1075968) in 0.11 seconds
+0064.559 (0) Table wp_woocommerce_order_itemmeta: finishing file(s) (2, 134.2 KB)
+0064.563 (0) Table wp_woocommerce_payment_tokenmeta: Total expected rows (via COUNT): 0
+0064.564 (0) Table wp_woocommerce_payment_tokenmeta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=799) in 0.00 seconds
+0064.567 (0) Table wp_woocommerce_payment_tokenmeta: finishing file(s) (2, 0.4 KB)
+0064.570 (0) Table wp_bv_fw_requests: Total expected rows (via COUNT): 1
+0064.571 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0064.573 (0) Table wp_bv_fw_requests: Rows added in this batch (next record: 388): 1 (uncompressed bytes in this segment=1576) in 0.00 seconds
+0064.575 (0) Table wp_bv_fw_requests: finishing file(s) (2, 0.6 KB)
+0064.579 (0) Table wp_bv_ip_store: Total expected rows (approximate): 5215
+0064.612 (0) Table wp_bv_ip_store: Rows added in this batch (next record: 5215): 5215 (uncompressed bytes in this segment=256133) in 0.03 seconds
+0064.615 (0) Table wp_bv_ip_store: finishing file(s) (2, 52.2 KB)
+0064.618 (0) Table wp_bv_lp_requests: Total expected rows (via COUNT): 1
+0064.619 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0064.621 (0) Table wp_bv_lp_requests: Rows added in this batch (next record: 10204): 1 (uncompressed bytes in this segment=1021) in 0.00 seconds
+0064.623 (0) Table wp_bv_lp_requests: finishing file(s) (2, 0.5 KB)
+0064.628 (0) Table wp_ce4wp_abandoned_checkout: Total expected rows (via COUNT): 0
+0064.629 (0) Table wp_ce4wp_abandoned_checkout: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1271) in 0.00 seconds
+0064.632 (0) Table wp_ce4wp_abandoned_checkout: finishing file(s) (2, 0.5 KB)
+0064.636 (0) Table wp_fooevents_check_in: Total expected rows (via COUNT): 0
+0064.637 (0) Table wp_fooevents_check_in: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=860) in 0.00 seconds
+0064.640 (0) Table wp_fooevents_check_in: finishing file(s) (2, 0.4 KB)
+0064.644 (0) Table wp_fsmpt_email_logs: Total expected rows (via COUNT): 4
+0064.645 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0064.647 (0) Table wp_fsmpt_email_logs: Rows added in this batch (next record: 4951): 4 (uncompressed bytes in this segment=3959) in 0.00 seconds
+0064.650 (0) Table wp_fsmpt_email_logs: finishing file(s) (2, 1.3 KB)
+0064.653 (0) Table wp_hurrytimer_evergreen: Total expected rows (via COUNT): 0
+0064.655 (0) Table wp_hurrytimer_evergreen: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=790) in 0.00 seconds
+0064.657 (0) Table wp_hurrytimer_evergreen: finishing file(s) (2, 0.4 KB)
+0064.660 (0) Table wp_kadence_conversions_events: Total expected rows (via COUNT): 61
+0064.662 (0) Table is relatively small; fetch_rows will thus be: 100 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0064.663 (0) Table wp_kadence_conversions_events: Rows added in this batch (next record: 2535): 61 (uncompressed bytes in this segment=4299) in 0.00 seconds
+0064.666 (0) Table wp_kadence_conversions_events: finishing file(s) (2, 1 KB)
+0064.668 (0) Table wp_mailchimp_carts: Total expected rows (approximate): 0
+0064.670 (0) Table wp_mailchimp_carts: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=643) in 0.00 seconds
+0064.672 (0) Table wp_mailchimp_carts: finishing file(s) (2, 0.4 KB)
+0064.676 (0) Table wp_mailchimp_jobs: Total expected rows (via COUNT): 0
+0064.676 (0) Table wp_mailchimp_jobs: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=596) in 0.00 seconds
+0064.679 (0) Table wp_mailchimp_jobs: finishing file(s) (2, 0.4 KB)
+0064.682 (0) Table wp_rank_math_internal_links: Total expected rows (via COUNT): 60
+0064.683 (0) Table is relatively small; fetch_rows will thus be: 100 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0064.684 (0) Table wp_rank_math_internal_links: Rows added in this batch (next record: 407): 60 (uncompressed bytes in this segment=7280) in 0.00 seconds
+0064.687 (0) Table wp_rank_math_internal_links: finishing file(s) (2, 1.6 KB)
+0064.689 (0) Table wp_rank_math_internal_meta: Total expected rows (via COUNT): 40
+0064.690 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0064.692 (0) Table wp_rank_math_internal_meta: Rows added in this batch (next record: 2726): 40 (uncompressed bytes in this segment=1400) in 0.00 seconds
+0064.695 (0) Table wp_rank_math_internal_meta: finishing file(s) (2, 0.5 KB)
+0064.697 (0) Table wp_wafp_clicks: Total expected rows (via COUNT): 26
+0064.699 (0) Table is relatively small; fetch_rows will thus be: 50 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0064.700 (0) Table wp_wafp_clicks: Rows added in this batch (next record: 26): 26 (uncompressed bytes in this segment=6643) in 0.00 seconds
+0064.703 (0) Table wp_wafp_clicks: finishing file(s) (2, 1.6 KB)
+0064.706 (0) Table wp_wafp_commissions: Total expected rows (via COUNT): 0
+0064.708 (0) Table wp_wafp_commissions: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1237) in 0.00 seconds
+0064.711 (0) Table wp_wafp_commissions: finishing file(s) (2, 0.5 KB)
+0064.714 (0) Table wp_wafp_customlinks: Total expected rows (via COUNT): 0
+0064.715 (0) Table wp_wafp_customlinks: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=724) in 0.00 seconds
+0064.718 (0) Table wp_wafp_customlinks: finishing file(s) (2, 0.4 KB)
+0064.721 (0) Table wp_wafp_events: Total expected rows (via COUNT): 251
+0064.722 (0) Table is relatively small; fetch_rows will thus be: 500 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0064.726 (0) Table wp_wafp_events: Rows added in this batch (next record: 251): 251 (uncompressed bytes in this segment=21676) in 0.01 seconds
+0064.729 (0) Table wp_wafp_events: finishing file(s) (2, 3.2 KB)
+0064.732 (0) Table wp_wafp_jobs: Total expected rows (via COUNT): 0
+0064.734 (0) Table wp_wafp_jobs: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1196) in 0.00 seconds
+0064.737 (0) Table wp_wafp_jobs: finishing file(s) (2, 0.5 KB)
+0064.741 (0) Table wp_wafp_payments: Total expected rows (via COUNT): 0
+0064.743 (0) Table wp_wafp_payments: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=827) in 0.00 seconds
+0064.746 (0) Table wp_wafp_payments: finishing file(s) (2, 0.4 KB)
+0064.750 (0) Table wp_wafp_transactions: Total expected rows (via COUNT): 0
+0064.752 (0) Table wp_wafp_transactions: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=2043) in 0.00 seconds
+0064.755 (0) Table wp_wafp_transactions: finishing file(s) (2, 0.6 KB)
+0064.761 (0) Table wp_wc_admin_note_actions: Total expected rows (via COUNT): 241
+0064.762 (0) Table is relatively small; fetch_rows will thus be: 250 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0064.766 (0) Table wp_wc_admin_note_actions: Rows added in this batch (next record: 56217): 241 (uncompressed bytes in this segment=48302) in 0.01 seconds
+0064.771 (0) Table wp_wc_admin_note_actions: finishing file(s) (2, 7.6 KB)
+0064.780 (0) Table wp_wc_admin_notes: Total expected rows (via COUNT): 199
+0064.781 (0) Table is relatively small; fetch_rows will thus be: 250 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0064.787 (0) Table wp_wc_admin_notes: Rows added in this batch (next record: 215): 199 (uncompressed bytes in this segment=94580) in 0.01 seconds
+0064.792 (0) Table wp_wc_admin_notes: finishing file(s) (2, 19.4 KB)
+0064.798 (0) Table wp_wc_customer_lookup: Total expected rows (via COUNT): 739
+0064.811 (0) Table wp_wc_customer_lookup: Rows added in this batch (next record: 768): 739 (uncompressed bytes in this segment=97127) in 0.01 seconds
+0064.815 (0) Table wp_wc_customer_lookup: finishing file(s) (2, 28.7 KB)
+0064.819 (0) Table wp_wc_download_log: Total expected rows (via COUNT): 0
+0064.821 (0) Table wp_wc_download_log: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=739) in 0.00 seconds
+0064.824 (0) Table wp_wc_download_log: finishing file(s) (2, 0.4 KB)
+0064.829 (0) Table wp_wc_order_addresses: Total expected rows (via COUNT): 0
+0064.831 (0) Table wp_wc_order_addresses: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1425) in 0.00 seconds
+0064.834 (0) Table wp_wc_order_addresses: finishing file(s) (2, 0.5 KB)
+0064.837 (0) Table wp_wc_order_coupon_lookup: Total expected rows (approximate): 227
+0064.840 (0) Table wp_wc_order_coupon_lookup: Rows added in this batch (next record: 1000): 227 (uncompressed bytes in this segment=11001) in 0.00 seconds
+0064.843 (0) Table wp_wc_order_coupon_lookup: finishing file(s) (2, 2.8 KB)
+0064.848 (0) Table wp_wc_order_operational_data: Total expected rows (via COUNT): 0
+0064.849 (0) Table wp_wc_order_operational_data: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1523) in 0.00 seconds
+0064.852 (0) Table wp_wc_order_operational_data: finishing file(s) (2, 0.6 KB)
+0064.856 (0) Table wp_wc_order_product_lookup: Total expected rows (approximate): 1209
+0064.872 (0) Table wp_wc_order_product_lookup: Rows added in this batch (next record: 2733): 1209 (uncompressed bytes in this segment=114111) in 0.02 seconds
+0064.875 (0) Table wp_wc_order_product_lookup: finishing file(s) (2, 19.8 KB)
+0064.879 (0) Table wp_wc_order_stats: Total expected rows (approximate): 1180
+0064.897 (0) Table wp_wc_order_stats: Rows added in this batch (next record: 4690): 1180 (uncompressed bytes in this segment=189719) in 0.02 seconds
+0064.900 (0) Table wp_wc_order_stats: finishing file(s) (2, 27.2 KB)
+0064.904 (0) Table wp_wc_order_tax_lookup: Total expected rows (approximate): 1111
+0064.912 (0) Table wp_wc_order_tax_lookup: Rows added in this batch (next record: 2000): 1111 (uncompressed bytes in this segment=63725) in 0.01 seconds
+0064.915 (0) Table wp_wc_order_tax_lookup: finishing file(s) (2, 11.9 KB)
+0064.919 (0) Table wp_wc_orders: Total expected rows (via COUNT): 0
+0064.921 (0) Table wp_wc_orders: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1693) in 0.00 seconds
+0064.924 (0) Table wp_wc_orders: finishing file(s) (2, 0.5 KB)
+0064.928 (0) Table wp_wc_orders_meta: Total expected rows (via COUNT): 0
+0064.931 (0) Table wp_wc_orders_meta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=756) in 0.00 seconds
+0064.934 (0) Table wp_wc_orders_meta: finishing file(s) (2, 0.4 KB)
+0064.937 (0) Table wp_wc_product_attributes_lookup: Total expected rows (approximate): 0
+0064.939 (0) Table wp_wc_product_attributes_lookup: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=862) in 0.00 seconds
+0064.942 (0) Table wp_wc_product_attributes_lookup: finishing file(s) (2, 0.4 KB)
+0064.945 (0) Table wp_wc_product_download_directories: Total expected rows (via COUNT): 2
+0064.947 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0064.948 (0) Table wp_wc_product_download_directories: Rows added in this batch (next record: 2): 2 (uncompressed bytes in this segment=933) in 0.00 seconds
+0064.952 (0) Table wp_wc_product_download_directories: finishing file(s) (2, 0.5 KB)
+0064.955 (0) Table wp_wc_rate_limits: Total expected rows (via COUNT): 0
+0064.957 (0) Table wp_wc_rate_limits: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=690) in 0.00 seconds
+0064.960 (0) Table wp_wc_rate_limits: finishing file(s) (2, 0.4 KB)
+0064.964 (0) Table wp_wc_webhooks: Total expected rows (via COUNT): 0
+0064.965 (0) Table wp_wc_webhooks: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1219) in 0.00 seconds
+0064.968 (0) Table wp_wc_webhooks: finishing file(s) (2, 0.5 KB)
+0064.972 (0) Table wp_wc_zapier_history: Total expected rows (via COUNT): 518
+0064.977 (0) Table wp_wc_zapier_history: Rows added in this batch (next record: 518): 518 (uncompressed bytes in this segment=67034) in 0.01 seconds
+0064.981 (0) Table wp_wc_zapier_history: finishing file(s) (2, 6.8 KB)
+0064.987 (0) Table wp_woocommerce_api_keys: Total expected rows (via COUNT): 1
+0064.988 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0064.992 (0) Table wp_woocommerce_api_keys: Rows added in this batch (next record: 23): 1 (uncompressed bytes in this segment=1314) in 0.01 seconds
+0064.996 (0) Table wp_woocommerce_api_keys: finishing file(s) (2, 0.6 KB)
+0065.000 (0) Table wp_woocommerce_attribute_taxonomies: Total expected rows (via COUNT): 0
+0065.002 (0) Table wp_woocommerce_attribute_taxonomies: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=939) in 0.00 seconds
+0065.006 (0) Table wp_woocommerce_attribute_taxonomies: finishing file(s) (2, 0.4 KB)
+0065.009 (0) Table wp_woocommerce_downloadable_product_permissions: Total expected rows (via COUNT): 0
+0065.011 (0) Table wp_woocommerce_downloadable_product_permissions: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1514) in 0.00 seconds
+0065.014 (0) Table wp_woocommerce_downloadable_product_permissions: finishing file(s) (2, 0.5 KB)
+0065.019 (0) Table wp_woocommerce_log: Total expected rows (via COUNT): 0
+0065.020 (0) Table wp_woocommerce_log: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=719) in 0.00 seconds
+0065.024 (0) Table wp_woocommerce_log: finishing file(s) (2, 0.4 KB)
+0065.028 (0) Table wp_woocommerce_order_items: Total expected rows (approximate): 2562
+0065.040 (0) Table wp_woocommerce_order_items: Rows added in this batch (next record: 2734): 2562 (uncompressed bytes in this segment=125129) in 0.01 seconds
+0065.043 (0) Table wp_woocommerce_order_items: finishing file(s) (2, 14.6 KB)
+0065.047 (0) Table wp_woocommerce_payment_tokens: Total expected rows (via COUNT): 0
+0065.048 (0) Table wp_woocommerce_payment_tokens: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=821) in 0.00 seconds
+0065.051 (0) Table wp_woocommerce_payment_tokens: finishing file(s) (2, 0.4 KB)
+0065.055 (0) Table wp_woocommerce_sessions: Total expected rows (via COUNT): 0
+0065.056 (0) Table wp_woocommerce_sessions: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=726) in 0.00 seconds
+0065.060 (0) Table wp_woocommerce_sessions: finishing file(s) (2, 0.4 KB)
+0065.064 (0) Table wp_woocommerce_shipping_zone_locations: Total expected rows (via COUNT): 1
+0065.066 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0065.068 (0) Table wp_woocommerce_shipping_zone_locations: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=965) in 0.00 seconds
+0065.071 (0) Table wp_woocommerce_shipping_zone_locations: finishing file(s) (2, 0.4 KB)
+0065.074 (0) Table wp_woocommerce_shipping_zone_methods: Total expected rows (via COUNT): 0
+0065.077 (0) Table wp_woocommerce_shipping_zone_methods: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=765) in 0.00 seconds
+0065.080 (0) Table wp_woocommerce_shipping_zone_methods: finishing file(s) (2, 0.4 KB)
+0065.083 (0) Table wp_woocommerce_shipping_zones: Total expected rows (via COUNT): 1
+0065.084 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0065.087 (0) Table wp_woocommerce_shipping_zones: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=712) in 0.00 seconds
+0065.090 (0) Table wp_woocommerce_shipping_zones: finishing file(s) (2, 0.4 KB)
+0065.093 (0) Table wp_woocommerce_tax_rate_locations: Total expected rows (via COUNT): 0
+0065.096 (0) Table wp_woocommerce_tax_rate_locations: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=836) in 0.00 seconds
+0065.099 (0) Table wp_woocommerce_tax_rate_locations: finishing file(s) (2, 0.4 KB)
+0065.102 (0) Table wp_woocommerce_tax_rates: Total expected rows (via COUNT): 13
+0065.104 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0065.106 (0) Table wp_woocommerce_tax_rates: Rows added in this batch (next record: 13): 13 (uncompressed bytes in this segment=2013) in 0.01 seconds
+0065.110 (0) Table wp_woocommerce_tax_rates: finishing file(s) (2, 0.6 KB)
+0065.113 (0) Table wp_ycd_subscribers: Total expected rows (via COUNT): 0
+0065.116 (0) Table wp_ycd_subscribers: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=525) in 0.00 seconds
+0065.119 (0) Table wp_ycd_subscribers: finishing file(s) (2, 0.3 KB)
+0065.120 (0) PHP event: code E_WARNING: filemtime(): stat failed for /home/518583.cloudwaysapps.com/jpuqjjnbrs/public_html/wp-content/updraft/backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db.gz (line 1976, wp-content/plugins/updraftplus/backup.php)
+0065.121 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_options.table.tmpr431609.gz (1/74/fopen): adding to final database dump
+0065.124 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_options.table.gz (2/74/fopen): adding to final database dump
+0065.125 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_users.table.tmpr27.gz (3/74/fopen): adding to final database dump
+0065.126 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_users.table.gz (4/74/fopen): adding to final database dump
+0065.126 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_usermeta.table.tmpr1497.gz (5/74/fopen): adding to final database dump
+0065.127 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_usermeta.table.gz (6/74/fopen): adding to final database dump
+0065.127 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_actionscheduler_actions.table.tmpr4964.gz (7/74/fopen): adding to final database dump
+0065.128 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_actionscheduler_actions.table.gz (8/74/fopen): adding to final database dump
+0065.130 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_actionscheduler_claims.table.tmpr0.gz (9/74/fopen): adding to final database dump
+0065.130 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_actionscheduler_claims.table.gz (10/74/fopen): adding to final database dump
+0065.131 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_actionscheduler_groups.table.tmpr10.gz (11/74/fopen): adding to final database dump
+0065.131 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_actionscheduler_groups.table.gz (12/74/fopen): adding to final database dump
+0065.132 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_actionscheduler_logs.table.tmpr13898.gz (13/74/fopen): adding to final database dump
+0065.133 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_actionscheduler_logs.table.gz (14/74/fopen): adding to final database dump
+0065.134 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_commentmeta.table.tmpr0.gz (15/74/fopen): adding to final database dump
+0065.134 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_commentmeta.table.gz (16/74/fopen): adding to final database dump
+0065.135 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_comments.table.tmpr4821.gz (17/74/fopen): adding to final database dump
+0065.136 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_comments.table.gz (18/74/fopen): adding to final database dump
+0065.137 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_kbp_countdown_entry.table.tmpr0.gz (19/74/fopen): adding to final database dump
+0065.138 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_kbp_countdown_entry.table.gz (20/74/fopen): adding to final database dump
+0065.138 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_kbp_form_entry.table.tmpr0.gz (21/74/fopen): adding to final database dump
+0065.139 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_kbp_form_entry.table.gz (22/74/fopen): adding to final database dump
+0065.139 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_kbp_form_entrymeta.table.tmpr0.gz (23/74/fopen): adding to final database dump
+0065.140 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_kbp_form_entrymeta.table.gz (24/74/fopen): adding to final database dump
+0065.140 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_links.table.tmpr0.gz (25/74/fopen): adding to final database dump
+0065.141 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_links.table.gz (26/74/fopen): adding to final database dump
+0065.142 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_postmeta.table.tmpr108944.gz (27/74/fopen): adding to final database dump
+0065.152 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_postmeta.table.gz (28/74/fopen): adding to final database dump
+0065.153 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_posts.table.tmpr4722.gz (29/74/fopen): adding to final database dump
+0065.175 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_posts.table.gz (30/74/fopen): adding to final database dump
+0065.176 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_term_relationships.table.tmpr100001.gz (31/74/fopen): adding to final database dump
+0065.177 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_term_relationships.table.gz (32/74/fopen): adding to final database dump
+0065.178 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_term_taxonomy.table.tmpr26.gz (33/74/fopen): adding to final database dump
+0065.179 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_term_taxonomy.table.gz (34/74/fopen): adding to final database dump
+0065.179 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_termmeta.table.tmpr20.gz (35/74/fopen): adding to final database dump
+0065.180 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_termmeta.table.gz (36/74/fopen): adding to final database dump
+0065.180 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_terms.table.tmpr26.gz (37/74/fopen): adding to final database dump
+0065.181 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_terms.table.gz (38/74/fopen): adding to final database dump
+0065.182 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wc_category_lookup.table.tmpr1001.gz (39/74/fopen): adding to final database dump
+0065.182 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wc_category_lookup.table.gz (40/74/fopen): adding to final database dump
+0065.183 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wc_product_meta_lookup.table.tmpr4513.gz (41/74/fopen): adding to final database dump
+0065.183 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wc_product_meta_lookup.table.gz (42/74/fopen): adding to final database dump
+0065.184 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wc_reserved_stock.table.tmpr1001.gz (43/74/fopen): adding to final database dump
+0065.184 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wc_reserved_stock.table.gz (44/74/fopen): adding to final database dump
+0065.185 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wc_tax_rate_classes.table.tmpr3.gz (45/74/fopen): adding to final database dump
+0065.186 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wc_tax_rate_classes.table.gz (46/74/fopen): adding to final database dump
+0065.186 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_woocommerce_order_itemmeta.table.tmpr20547.gz (47/74/fopen): adding to final database dump
+0065.188 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_woocommerce_order_itemmeta.table.gz (48/74/fopen): adding to final database dump
+0065.189 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_woocommerce_payment_tokenmeta.table.tmpr0.gz (49/74/fopen): adding to final database dump
+0065.190 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_woocommerce_payment_tokenmeta.table.gz (50/74/fopen): adding to final database dump
+0065.190 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_bv_fw_requests.table.tmpr389.gz (51/74/fopen): adding to final database dump
+0065.191 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_bv_fw_requests.table.gz (52/74/fopen): adding to final database dump
+0065.191 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_bv_ip_store.table.tmpr5216.gz (53/74/fopen): adding to final database dump
+0065.192 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_bv_ip_store.table.gz (54/74/fopen): adding to final database dump
+0065.193 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_bv_lp_requests.table.tmpr10205.gz (55/74/fopen): adding to final database dump
+0065.194 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_bv_lp_requests.table.gz (56/74/fopen): adding to final database dump
+0065.194 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_ce4wp_abandoned_checkout.table.tmpr0.gz (57/74/fopen): adding to final database dump
+0065.195 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_ce4wp_abandoned_checkout.table.gz (58/74/fopen): adding to final database dump
+0065.195 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_fooevents_check_in.table.tmpr0.gz (59/74/fopen): adding to final database dump
+0065.196 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_fooevents_check_in.table.gz (60/74/fopen): adding to final database dump
+0065.196 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_fsmpt_email_logs.table.tmpr4952.gz (61/74/fopen): adding to final database dump
+0065.197 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_fsmpt_email_logs.table.gz (62/74/fopen): adding to final database dump
+0065.198 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_hurrytimer_evergreen.table.tmpr0.gz (63/74/fopen): adding to final database dump
+0065.198 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_hurrytimer_evergreen.table.gz (64/74/fopen): adding to final database dump
+0065.199 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_kadence_conversions_events.table.tmpr2536.gz (65/74/fopen): adding to final database dump
+0065.199 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_kadence_conversions_events.table.gz (66/74/fopen): adding to final database dump
+0065.200 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_mailchimp_carts.table.tmpr1.gz (67/74/fopen): adding to final database dump
+0065.200 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_mailchimp_carts.table.gz (68/74/fopen): adding to final database dump
+0065.201 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_mailchimp_jobs.table.tmpr0.gz (69/74/fopen): adding to final database dump
+0065.202 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_mailchimp_jobs.table.gz (70/74/fopen): adding to final database dump
+0065.202 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_rank_math_internal_links.table.tmpr408.gz (71/74/fopen): adding to final database dump
+0065.203 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_rank_math_internal_links.table.gz (72/74/fopen): adding to final database dump
+0065.203 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_rank_math_internal_meta.table.tmpr2727.gz (73/74/fopen): adding to final database dump
+0065.204 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_rank_math_internal_meta.table.gz (74/74/fopen): adding to final database dump
+0065.204 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wafp_clicks.table.tmpr27.gz (75/74/fopen): adding to final database dump
+0065.205 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wafp_clicks.table.gz (76/74/fopen): adding to final database dump
+0065.206 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wafp_commissions.table.tmpr0.gz (77/74/fopen): adding to final database dump
+0065.206 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wafp_commissions.table.gz (78/74/fopen): adding to final database dump
+0065.207 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wafp_customlinks.table.tmpr0.gz (79/74/fopen): adding to final database dump
+0065.207 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wafp_customlinks.table.gz (80/74/fopen): adding to final database dump
+0065.208 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wafp_events.table.tmpr252.gz (81/74/fopen): adding to final database dump
+0065.208 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wafp_events.table.gz (82/74/fopen): adding to final database dump
+0065.209 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wafp_jobs.table.tmpr0.gz (83/74/fopen): adding to final database dump
+0065.210 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wafp_jobs.table.gz (84/74/fopen): adding to final database dump
+0065.210 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wafp_payments.table.tmpr0.gz (85/74/fopen): adding to final database dump
+0065.211 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wafp_payments.table.gz (86/74/fopen): adding to final database dump
+0065.211 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wafp_transactions.table.tmpr0.gz (87/74/fopen): adding to final database dump
+0065.212 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wafp_transactions.table.gz (88/74/fopen): adding to final database dump
+0065.212 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wc_admin_note_actions.table.tmpr56218.gz (89/74/fopen): adding to final database dump
+0065.213 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wc_admin_note_actions.table.gz (90/74/fopen): adding to final database dump
+0065.213 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wc_admin_notes.table.tmpr216.gz (91/74/fopen): adding to final database dump
+0065.214 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wc_admin_notes.table.gz (92/74/fopen): adding to final database dump
+0065.215 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wc_customer_lookup.table.tmpr769.gz (93/74/fopen): adding to final database dump
+0065.215 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wc_customer_lookup.table.gz (94/74/fopen): adding to final database dump
+0065.216 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wc_download_log.table.tmpr0.gz (95/74/fopen): adding to final database dump
+0065.216 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wc_download_log.table.gz (96/74/fopen): adding to final database dump
+0065.217 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wc_order_addresses.table.tmpr0.gz (97/74/fopen): adding to final database dump
+0065.217 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wc_order_addresses.table.gz (98/74/fopen): adding to final database dump
+0065.218 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wc_order_coupon_lookup.table.tmpr1001.gz (99/74/fopen): adding to final database dump
+0065.219 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wc_order_coupon_lookup.table.gz (100/74/fopen): adding to final database dump
+0065.220 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wc_order_operational_data.table.tmpr0.gz (101/74/fopen): adding to final database dump
+0065.220 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wc_order_operational_data.table.gz (102/74/fopen): adding to final database dump
+0065.221 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wc_order_product_lookup.table.tmpr2734.gz (103/74/fopen): adding to final database dump
+0065.222 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wc_order_product_lookup.table.gz (104/74/fopen): adding to final database dump
+0065.222 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wc_order_stats.table.tmpr4691.gz (105/74/fopen): adding to final database dump
+0065.223 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wc_order_stats.table.gz (106/74/fopen): adding to final database dump
+0065.224 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wc_order_tax_lookup.table.tmpr2001.gz (107/74/fopen): adding to final database dump
+0065.224 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wc_order_tax_lookup.table.gz (108/74/fopen): adding to final database dump
+0065.225 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wc_orders.table.tmpr0.gz (109/74/fopen): adding to final database dump
+0065.226 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wc_orders.table.gz (110/74/fopen): adding to final database dump
+0065.226 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wc_orders_meta.table.tmpr0.gz (111/74/fopen): adding to final database dump
+0065.226 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wc_orders_meta.table.gz (112/74/fopen): adding to final database dump
+0065.227 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wc_product_attributes_lookup.table.tmpr1.gz (113/74/fopen): adding to final database dump
+0065.227 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wc_product_attributes_lookup.table.gz (114/74/fopen): adding to final database dump
+0065.228 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wc_product_download_directories.table.tmpr3.gz (115/74/fopen): adding to final database dump
+0065.228 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wc_product_download_directories.table.gz (116/74/fopen): adding to final database dump
+0065.229 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wc_rate_limits.table.tmpr0.gz (117/74/fopen): adding to final database dump
+0065.230 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wc_rate_limits.table.gz (118/74/fopen): adding to final database dump
+0065.230 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wc_webhooks.table.tmpr0.gz (119/74/fopen): adding to final database dump
+0065.231 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wc_webhooks.table.gz (120/74/fopen): adding to final database dump
+0065.231 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wc_zapier_history.table.tmpr519.gz (121/74/fopen): adding to final database dump
+0065.232 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_wc_zapier_history.table.gz (122/74/fopen): adding to final database dump
+0065.232 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_woocommerce_api_keys.table.tmpr24.gz (123/74/fopen): adding to final database dump
+0065.233 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_woocommerce_api_keys.table.gz (124/74/fopen): adding to final database dump
+0065.234 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_woocommerce_attribute_taxonomies.table.tmpr0.gz (125/74/fopen): adding to final database dump
+0065.234 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_woocommerce_attribute_taxonomies.table.gz (126/74/fopen): adding to final database dump
+0065.234 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_woocommerce_downloadable_product_permissions.table.tmpr0.gz (127/74/fopen): adding to final database dump
+0065.235 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_woocommerce_downloadable_product_permissions.table.gz (128/74/fopen): adding to final database dump
+0065.236 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_woocommerce_log.table.tmpr0.gz (129/74/fopen): adding to final database dump
+0065.236 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_woocommerce_log.table.gz (130/74/fopen): adding to final database dump
+0065.237 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_woocommerce_order_items.table.tmpr2735.gz (131/74/fopen): adding to final database dump
+0065.237 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_woocommerce_order_items.table.gz (132/74/fopen): adding to final database dump
+0065.238 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_woocommerce_payment_tokens.table.tmpr0.gz (133/74/fopen): adding to final database dump
+0065.238 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_woocommerce_payment_tokens.table.gz (134/74/fopen): adding to final database dump
+0065.239 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_woocommerce_sessions.table.tmpr0.gz (135/74/fopen): adding to final database dump
+0065.239 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_woocommerce_sessions.table.gz (136/74/fopen): adding to final database dump
+0065.240 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_woocommerce_shipping_zone_locations.table.tmpr2.gz (137/74/fopen): adding to final database dump
+0065.240 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_woocommerce_shipping_zone_locations.table.gz (138/74/fopen): adding to final database dump
+0065.241 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_woocommerce_shipping_zone_methods.table.tmpr0.gz (139/74/fopen): adding to final database dump
+0065.241 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_woocommerce_shipping_zone_methods.table.gz (140/74/fopen): adding to final database dump
+0065.242 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_woocommerce_shipping_zones.table.tmpr2.gz (141/74/fopen): adding to final database dump
+0065.242 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_woocommerce_shipping_zones.table.gz (142/74/fopen): adding to final database dump
+0065.243 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_woocommerce_tax_rate_locations.table.tmpr0.gz (143/74/fopen): adding to final database dump
+0065.243 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_woocommerce_tax_rate_locations.table.gz (144/74/fopen): adding to final database dump
+0065.244 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_woocommerce_tax_rates.table.tmpr14.gz (145/74/fopen): adding to final database dump
+0065.244 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_woocommerce_tax_rates.table.gz (146/74/fopen): adding to final database dump
+0065.245 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_ycd_subscribers.table.tmpr0.gz (147/74/fopen): adding to final database dump
+0065.246 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db-table-wp_ycd_subscribers.table.gz (148/74/fopen): adding to final database dump
+0065.251 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db.gz: finished writing out complete database file (3946.4 KB)
+0065.301 (0) Total database tables backed up: 74 (backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db.gz, size: 4041201, sha1: a8e465d7c2c477e9559d46595569fd18fd630cd1, sha256: 96bd06f4e457a0724707b986349367c32dda5f3d6bb39596ce22014164c63879)
+0065.312 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-themes.zip: themes: This file has not yet been successfully uploaded: will queue
+0065.313 (0) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db.gz: db: This file has not yet been successfully uploaded: will queue
+0065.313 (0) Saving backup history. Total backup size: 8.9 MB
+0065.317 (0) Requesting upload of the files that have not yet been successfully uploaded (2)
+0065.319 (0) Cloud backup selection (1/1): ftp with instance (1/1) (last)
+0065.319 (0) Beginning dispatch of backup to remote (ftp) (instance identifier s-7a6419798e832e354e3faa585cf46ab8)
+0065.613 (0) FTP: upload attempt: backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-themes.zip -> ftp://jeff@goodhewhome.synology.me/WordPress Backup Folder/Dry Eye Summit/backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-themes.zip
+0125.684 (0) PHP event: code E_WARNING: ftp_nb_fput(): php_connect_nonb() failed: Operation now in progress (115) (line 1057, wp-content/plugins/updraftplus/addons/sftp.php)
+0125.687 (0) PHP event: code E_WARNING: ftp_nb_fput(): Type set to I. (line 1057, wp-content/plugins/updraftplus/addons/sftp.php)
+0125.688 (0) FTP upload: error (0)
+0125.690 (0) FTP: ERROR: FTP upload failed
+0125.690 (0) FTP: upload attempt: backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db.gz -> ftp://jeff@goodhewhome.synology.me/WordPress Backup Folder/Dry Eye Summit/backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db.gz
+0185.768 (0) PHP event: code E_WARNING: ftp_nb_fput(): php_connect_nonb() failed: Operation now in progress (115) (line 1057, wp-content/plugins/updraftplus/addons/sftp.php)
+0185.771 (0) PHP event: code E_WARNING: ftp_nb_fput(): Entering Passive Mode (192,168,1,252,217,85) (line 1057, wp-content/plugins/updraftplus/addons/sftp.php)
+0185.772 (0) FTP upload: error (0)
+0185.773 (0) FTP: ERROR: FTP upload failed
+0185.775 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0185.777 (0) Number of backup sets in history: 29; groups (db): 1
+0185.778 (0) Examining (for databases) backup set with group_id=0, nonce=c5885fc162b2, datestamp=1702971004 (Dec 19 2023 07:30:04)
+0185.779 (0) This backup set is the backup set just made, so will not be deleted.
+0185.779 (0) Examining (for databases) backup set with group_id=0, nonce=6a6f1590238e, datestamp=1702771821 (Dec 17 2023 00:10:21)
+0185.779 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0185.780 (0) Examining (for databases) backup set with group_id=0, nonce=e8ff9cc42ade, datestamp=1702166926 (Dec 10 2023 00:08:46)
+0185.780 (0) 1702166926: db: this set includes a database (backup_2023-12-10-0008_Dry_Eye_Summit_e8ff9cc42ade-db.gz); db count is now 2
+0185.780 (0) 1702166926: db: over retain limit (2); will delete this database
+0185.835 (0) FTP: delete: succeeded (WordPress Backup Folder/Dry Eye Summit/backup_2023-12-10-0008_Dry_Eye_Summit_e8ff9cc42ade-db.gz)
+0185.839 (0) This backup set remains non-empty (f=1/d=0); will retain in history
+0185.839 (0) Examining (for databases) backup set with group_id=0, nonce=6c6af818ec64, datestamp=1701984418 (Dec 07 2023 21:26:58)
+0185.839 (0) Examining (for databases) backup set with group_id=0, nonce=4c9c5968d62a, datestamp=1699514304 (Nov 09 2023 07:18:24)
+0185.839 (0) Examining (for databases) backup set with group_id=0, nonce=2903696c9f15, datestamp=1699461659 (Nov 08 2023 16:40:59)
+0185.839 (0) Examining (for databases) backup set with group_id=0, nonce=ee8718351cb4, datestamp=1697181704 (Oct 13 2023 07:21:44)
+0185.839 (0) Examining (for databases) backup set with group_id=0, nonce=41318e1d4a8b, datestamp=1693336343 (Aug 29 2023 19:12:23)
+0185.839 (0) Examining (for databases) backup set with group_id=0, nonce=5d39f43623ce, datestamp=1691565030 (Aug 09 2023 07:10:30)
+0185.839 (0) Examining (for databases) backup set with group_id=0, nonce=ab33ca77a088, datestamp=1684567758 (May 20 2023 07:29:18)
+0185.839 (0) Examining (for databases) backup set with group_id=0, nonce=47024d16963a, datestamp=1684264195 (May 16 2023 19:09:55)
+0185.839 (0) Examining (for databases) backup set with group_id=0, nonce=354fc8adb528, datestamp=1680117197 (Mar 29 2023 19:13:17)
+0185.839 (0) Examining (for databases) backup set with group_id=0, nonce=2271f8bcb113, datestamp=1668583104 (Nov 16 2022 07:18:24)
+0185.839 (0) Examining (for databases) backup set with group_id=0, nonce=cf5b79987112, datestamp=1667372857 (Nov 02 2022 07:07:37)
+0185.839 (0) Examining (for databases) backup set with group_id=0, nonce=e64370f588a2, datestamp=1666061517 (Oct 18 2022 02:51:57)
+0185.840 (0) Examining (for databases) backup set with group_id=0, nonce=6ed356b3467b, datestamp=1661929833 (Aug 31 2022 07:10:33)
+0185.840 (0) Examining (for databases) backup set with group_id=0, nonce=00ef37ef07e6, datestamp=1657652929 (Jul 12 2022 19:08:49)
+0185.840 (0) Examining (for databases) backup set with group_id=0, nonce=691b274f9ed2, datestamp=1653462757 (May 25 2022 07:12:37)
+0185.840 (0) Examining (for databases) backup set with group_id=0, nonce=fe5f605da315, datestamp=1649229015 (Apr 06 2022 07:10:15)
+0185.840 (0) Examining (for databases) backup set with group_id=0, nonce=5cb5f19b0a3b, datestamp=1646983439 (Mar 11 2022 07:23:59)
+0185.840 (0) Examining (for databases) backup set with group_id=0, nonce=1055a4f96518, datestamp=1645556905 (Feb 22 2022 19:08:25)
+0185.840 (0) Examining (for databases) backup set with group_id=0, nonce=7173dadf0c48, datestamp=1643181433 (Jan 26 2022 07:17:13)
+0185.840 (0) Examining (for databases) backup set with group_id=0, nonce=679b98468a2b, datestamp=1641503969 (Jan 06 2022 21:19:29)
+0185.840 (0) Examining (for databases) backup set with group_id=0, nonce=b32362f99a5a, datestamp=1636571226 (Nov 10 2021 19:07:06)
+0185.840 (0) Examining (for databases) backup set with group_id=0, nonce=864ac9888d26, datestamp=1631171451 (Sep 09 2021 07:10:51)
+0185.840 (0) Examining (for databases) backup set with group_id=0, nonce=d3e6414b6171, datestamp=1626808024 (Jul 20 2021 19:07:04)
+0185.840 (0) Examining (for databases) backup set with group_id=0, nonce=6844a45bcc68, datestamp=1620868231 (May 13 2021 01:10:31)
+0185.840 (0) Examining (for databases) backup set with group_id=0, nonce=b4dc681669be, datestamp=1618521108 (Apr 15 2021 21:11:48)
+0185.840 (0) Examining (for databases) backup set with group_id=0, nonce=6ad370f9fc86, datestamp=1615360580 (Mar 10 2021 07:16:20)
+0185.840 (0) Number of backup sets in history: 29; groups (files): 24
+0185.840 (0) Examining (for files) backup set with nonce=c5885fc162b2, datestamp=1702971004 (Dec 19 2023 07:30:04)
+0185.840 (0) This backup set is the backup set just made, so will not be deleted.
+0185.841 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0185.842 (0) Examining (for files) backup set with nonce=6a6f1590238e, datestamp=1702771821 (Dec 17 2023 00:10:21)
+0185.842 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0185.842 (0) Examining (for files) backup set with nonce=e8ff9cc42ade, datestamp=1702166926 (Dec 10 2023 00:08:46)
+0185.842 (0) themes: over retain limit (2); will delete this file entity
+0185.893 (0) FTP: delete: succeeded (WordPress Backup Folder/Dry Eye Summit/backup_2023-12-10-0008_Dry_Eye_Summit_e8ff9cc42ade-themes.zip)
+0185.897 (0) This backup set remains non-empty (f=1/d=0); will retain in history
+0185.898 (0) Examining (for files) backup set with nonce=6c6af818ec64, datestamp=1701984418 (Dec 07 2023 21:26:58)
+0185.898 (0) This backup set (1701984418) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0185.898 (0) This backup set remains non-empty (f=1/d=0); will retain in history
+0185.898 (0) Examining (for files) backup set with nonce=2903696c9f15, datestamp=1699461659 (Nov 08 2023 16:40:59)
+0185.898 (0) This backup set (1699461659) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0185.898 (0) This backup set remains non-empty (f=1/d=0); will retain in history
+0185.898 (0) Examining (for files) backup set with nonce=4c9c5968d62a, datestamp=1699514304 (Nov 09 2023 07:18:24)
+0185.898 (0) This backup set (1699514304) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0185.898 (0) This backup set remains non-empty (f=1/d=0); will retain in history
+0185.898 (0) Examining (for files) backup set with nonce=ee8718351cb4, datestamp=1697181704 (Oct 13 2023 07:21:44)
+0185.898 (0) This backup set (1697181704) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0185.898 (0) This backup set remains non-empty (f=1/d=0); will retain in history
+0185.898 (0) Examining (for files) backup set with nonce=41318e1d4a8b, datestamp=1693336343 (Aug 29 2023 19:12:23)
+0185.898 (0) This backup set (1693336343) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0185.898 (0) This backup set remains non-empty (f=1/d=0); will retain in history
+0185.898 (0) Examining (for files) backup set with nonce=5d39f43623ce, datestamp=1691565030 (Aug 09 2023 07:10:30)
+0185.898 (0) This backup set (1691565030) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0185.898 (0) This backup set remains non-empty (f=1/d=0); will retain in history
+0185.898 (0) Examining (for files) backup set with nonce=47024d16963a, datestamp=1684264195 (May 16 2023 19:09:55)
+0185.898 (0) This backup set (1684264195) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0185.898 (0) This backup set remains non-empty (f=1/d=0); will retain in history
+0185.898 (0) Examining (for files) backup set with nonce=ab33ca77a088, datestamp=1684567758 (May 20 2023 07:29:18)
+0185.898 (0) This backup set (1684567758) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0185.898 (0) This backup set remains non-empty (f=1/d=0); will retain in history
+0185.898 (0) Examining (for files) backup set with nonce=354fc8adb528, datestamp=1680117197 (Mar 29 2023 19:13:17)
+0185.898 (0) This backup set (1680117197) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0185.898 (0) This backup set remains non-empty (f=1/d=0); will retain in history
+0185.898 (0) Examining (for files) backup set with nonce=2271f8bcb113, datestamp=1668583104 (Nov 16 2022 07:18:24)
+0185.898 (0) This backup set (1668583104) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0185.898 (0) This backup set remains non-empty (f=1/d=0); will retain in history
+0185.898 (0) Examining (for files) backup set with nonce=cf5b79987112, datestamp=1667372857 (Nov 02 2022 07:07:37)
+0185.898 (0) This backup set (1667372857) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0185.898 (0) This backup set remains non-empty (f=1/d=0); will retain in history
+0185.898 (0) Examining (for files) backup set with nonce=e64370f588a2, datestamp=1666061517 (Oct 18 2022 02:51:57)
+0185.898 (0) This backup set (1666061517) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0185.898 (0) This backup set remains non-empty (f=1/d=0); will retain in history
+0185.898 (0) Examining (for files) backup set with nonce=6ed356b3467b, datestamp=1661929833 (Aug 31 2022 07:10:33)
+0185.898 (0) This backup set (1661929833) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0185.898 (0) This backup set remains non-empty (f=1/d=0); will retain in history
+0185.898 (0) Examining (for files) backup set with nonce=00ef37ef07e6, datestamp=1657652929 (Jul 12 2022 19:08:49)
+0185.898 (0) This backup set (1657652929) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0185.898 (0) This backup set remains non-empty (f=1/d=0); will retain in history
+0185.898 (0) Examining (for files) backup set with nonce=691b274f9ed2, datestamp=1653462757 (May 25 2022 07:12:37)
+0185.898 (0) This backup set (1653462757) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0185.898 (0) This backup set remains non-empty (f=1/d=0); will retain in history
+0185.898 (0) Examining (for files) backup set with nonce=fe5f605da315, datestamp=1649229015 (Apr 06 2022 07:10:15)
+0185.898 (0) This backup set (1649229015) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0185.898 (0) This backup set remains non-empty (f=1/d=0); will retain in history
+0185.898 (0) Examining (for files) backup set with nonce=5cb5f19b0a3b, datestamp=1646983439 (Mar 11 2022 07:23:59)
+0185.898 (0) This backup set (1646983439) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0185.898 (0) This backup set remains non-empty (f=1/d=0); will retain in history
+0185.898 (0) Examining (for files) backup set with nonce=1055a4f96518, datestamp=1645556905 (Feb 22 2022 19:08:25)
+0185.898 (0) This backup set (1645556905) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0185.898 (0) This backup set remains non-empty (f=1/d=0); will retain in history
+0185.899 (0) Examining (for files) backup set with nonce=7173dadf0c48, datestamp=1643181433 (Jan 26 2022 07:17:13)
+0185.899 (0) This backup set (1643181433) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0185.899 (0) This backup set remains non-empty (f=1/d=0); will retain in history
+0185.899 (0) Examining (for files) backup set with nonce=679b98468a2b, datestamp=1641503969 (Jan 06 2022 21:19:29)
+0185.899 (0) This backup set (1641503969) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0185.899 (0) This backup set remains non-empty (f=1/d=0); will retain in history
+0185.899 (0) Examining (for files) backup set with nonce=b32362f99a5a, datestamp=1636571226 (Nov 10 2021 19:07:06)
+0185.899 (0) This backup set (1636571226) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0185.899 (0) This backup set remains non-empty (f=1/d=0); will retain in history
+0185.899 (0) Examining (for files) backup set with nonce=864ac9888d26, datestamp=1631171451 (Sep 09 2021 07:10:51)
+0185.899 (0) This backup set (1631171451) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0185.899 (0) This backup set remains non-empty (f=1/d=0); will retain in history
+0185.899 (0) Examining (for files) backup set with nonce=d3e6414b6171, datestamp=1626808024 (Jul 20 2021 19:07:04)
+0185.899 (0) This backup set (1626808024) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0185.899 (0) This backup set remains non-empty (f=1/d=0); will retain in history
+0185.899 (0) Examining (for files) backup set with nonce=6844a45bcc68, datestamp=1620868231 (May 13 2021 01:10:31)
+0185.899 (0) This backup set (1620868231) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0185.899 (0) This backup set remains non-empty (f=1/d=0); will retain in history
+0185.899 (0) Examining (for files) backup set with nonce=b4dc681669be, datestamp=1618521108 (Apr 15 2021 21:11:48)
+0185.899 (0) This backup set (1618521108) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0185.899 (0) This backup set remains non-empty (f=1/d=0); will retain in history
+0185.899 (0) Examining (for files) backup set with nonce=6ad370f9fc86, datestamp=1615360580 (Mar 10 2021 07:16:20)
+0185.899 (0) This backup set (1615360580) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0185.899 (0) This backup set remains non-empty (f=1/d=0); will retain in history
+0185.899 (0) Retain: saving new backup history (sets now: 29) and finishing retain operation
+0185.925 (0) Resume backup (c5885fc162b2, 0): finish run
+0185.927 (0) Decremented the semaphore (fd) by 1
+0185.930 (0) Semaphore (fd) unlocked
+0185.931 (0) There were errors in the uploads, so the 'resume' event is remaining scheduled
+0185.932 (0) No email will/can be sent - the user has not configured an email address.
+0185.933 (0) The backup has not finished; a resumption is scheduled
+0365.000 (1) Opened log file at time: Tue, 19 Dec 2023 07:36:09 +0000 on https://dryeyesummit.ca
+0365.002 (1) UpdraftPlus WordPress backup plugin (https://updraftplus.com): 2.23.10.26 WP: 6.4.2 PHP: 8.0.30 (fpm-fcgi, Linux 518583.cloudwaysapps.com 4.19.0-21-amd64 #1 SMP Debian 4.19.249-2 (2022-06-30) x86_64) MySQL: 10.4.20-MariaDB-1:10.4.20+maria~buster-log (max packet size=134217728) WPLANG: en_US Server: Apache/2.4.58 (Debian) safe_mode: 0 max_execution_time: 900 memory_limit: 256M (used: 72.4M | 76M) multisite: N openssl: OpenSSL 1.1.1n  15 Mar 2022 mcrypt: N LANG:  ZipArchive::addFile: Y
+0365.003 (1) Free space on disk containing Updraft's temporary directory: 5534.9 MB
+0365.004 (1) Requesting backup semaphore lock (c5885fc162b2)
+0365.045 (1) [Debug] Lock option (updraft_lock_c5885fc162b2, wp_options) was created in the database
+0365.046 (1) [Info] Lock (updraft_lock_c5885fc162b2, wp_options) acquired after initialising the database
+0365.047 (1) Backup run: resumption=1, nonce=c5885fc162b2, file_nonce=c5885fc162b2 begun at=1702971004 (365s ago), job type=backup, previous check-in=185.89s
+0365.048 (1) We are in "one shot" mode - no resumptions will be scheduled
+0365.066 (1) Checking if we have a zip executable available
+0365.068 (1) Creation of backups of directories: already finished
+0365.068 (1) Saving backup status to database (elements: 2)
+0365.076 (1) Database dump (WordPress DB): Creation was completed already
+0365.077 (1) SQL compatibility mode is: ERROR_FOR_DIVISION_BY_ZERO,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION
+0365.088 (1) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-themes.zip: themes: This file has not yet been successfully uploaded: will queue
+0365.088 (1) backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db.gz: db: This file has not yet been successfully uploaded: will queue
+0365.089 (1) Saving backup history. Total backup size: 8.9 MB
+0365.092 (1) Requesting upload of the files that have not yet been successfully uploaded (2)
+0365.094 (1) Cloud backup selection (1/1): ftp with instance (1/1) (last)
+0365.095 (1) Beginning dispatch of backup to remote (ftp) (instance identifier s-7a6419798e832e354e3faa585cf46ab8)
+0365.387 (1) FTP: upload attempt: backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-themes.zip -> ftp://jeff@goodhewhome.synology.me/WordPress Backup Folder/Dry Eye Summit/backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-themes.zip
+0425.476 (1) PHP event: code E_WARNING: ftp_nb_fput(): php_connect_nonb() failed: Operation now in progress (115) (line 1057, wp-content/plugins/updraftplus/addons/sftp.php)
+0425.504 (1) PHP event: code E_WARNING: ftp_nb_fput(): WordPress Backup Folder/Dry Eye Summit/backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-themes.zip: No such file or directory. (line 1057, wp-content/plugins/updraftplus/addons/sftp.php)
+0425.506 (1) FTP upload: error (0)
+0425.507 (1) FTP: ERROR: FTP upload failed
+0425.508 (1) An error condition has occurred for the first time during this job
+0425.509 (1) FTP: upload attempt: backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db.gz -> ftp://jeff@goodhewhome.synology.me/WordPress Backup Folder/Dry Eye Summit/backup_2023-12-19-0730_Dry_Eye_Summit_c5885fc162b2-db.gz
+0485.603 (1) PHP event: code E_WARNING: ftp_nb_fput(): php_connect_nonb() failed: Operation now in progress (115) (line 1057, wp-content/plugins/updraftplus/addons/sftp.php)
+0485.614 (1) PHP event: code E_WARNING: ftp_nb_fput(): Entering Passive Mode (192,168,1,252,217,228) (line 1057, wp-content/plugins/updraftplus/addons/sftp.php)
+0485.615 (1) FTP upload: error (0)
+0485.617 (1) FTP: ERROR: FTP upload failed
+0485.621 (1) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0485.625 (1) Number of backup sets in history: 29; groups (db): 1
+0485.627 (1) Examining (for databases) backup set with group_id=0, nonce=c5885fc162b2, datestamp=1702971004 (Dec 19 2023 07:30:04)
+0485.627 (1) This backup set is the backup set just made, so will not be deleted.
+0485.627 (1) Examining (for databases) backup set with group_id=0, nonce=6a6f1590238e, datestamp=1702771821 (Dec 17 2023 00:10:21)
+0485.628 (1) This backup set remains non-empty (f=1/d=1); will retain in history
+0485.628 (1) Examining (for databases) backup set with group_id=0, nonce=e8ff9cc42ade, datestamp=1702166926 (Dec 10 2023 00:08:46)
+0485.628 (1) Examining (for databases) backup set with group_id=0, nonce=6c6af818ec64, datestamp=1701984418 (Dec 07 2023 21:26:58)
+0485.628 (1) Examining (for databases) backup set with group_id=0, nonce=4c9c5968d62a, datestamp=1699514304 (Nov 09 2023 07:18:24)
+0485.628 (1) Examining (for databases) backup set with group_id=0, nonce=2903696c9f15, datestamp=1699461659 (Nov 08 2023 16:40:59)
+0485.628 (1) Examining (for databases) backup set with group_id=0, nonce=ee8718351cb4, datestamp=1697181704 (Oct 13 2023 07:21:44)
+0485.628 (1) Examining (for databases) backup set with group_id=0, nonce=41318e1d4a8b, datestamp=1693336343 (Aug 29 2023 19:12:23)
+0485.628 (1) Examining (for databases) backup set with group_id=0, nonce=5d39f43623ce, datestamp=1691565030 (Aug 09 2023 07:10:30)
+0485.628 (1) Examining (for databases) backup set with group_id=0, nonce=ab33ca77a088, datestamp=1684567758 (May 20 2023 07:29:18)
+0485.628 (1) Examining (for databases) backup set with group_id=0, nonce=47024d16963a, datestamp=1684264195 (May 16 2023 19:09:55)
+0485.628 (1) Examining (for databases) backup set with group_id=0, nonce=354fc8adb528, datestamp=1680117197 (Mar 29 2023 19:13:17)
+0485.628 (1) Examining (for databases) backup set with group_id=0, nonce=2271f8bcb113, datestamp=1668583104 (Nov 16 2022 07:18:24)
+0485.628 (1) Examining (for databases) backup set with group_id=0, nonce=cf5b79987112, datestamp=1667372857 (Nov 02 2022 07:07:37)
+0485.628 (1) Examining (for databases) backup set with group_id=0, nonce=e64370f588a2, datestamp=1666061517 (Oct 18 2022 02:51:57)
+0485.628 (1) Examining (for databases) backup set with group_id=0, nonce=6ed356b3467b, datestamp=1661929833 (Aug 31 2022 07:10:33)
+0485.628 (1) Examining (for databases) backup set with group_id=0, nonce=00ef37ef07e6, datestamp=1657652929 (Jul 12 2022 19:08:49)
+0485.628 (1) Examining (for databases) backup set with group_id=0, nonce=691b274f9ed2, datestamp=1653462757 (May 25 2022 07:12:37)
+0485.628 (1) Examining (for databases) backup set with group_id=0, nonce=fe5f605da315, datestamp=1649229015 (Apr 06 2022 07:10:15)
+0485.628 (1) Examining (for databases) backup set with group_id=0, nonce=5cb5f19b0a3b, datestamp=1646983439 (Mar 11 2022 07:23:59)
+0485.628 (1) Examining (for databases) backup set with group_id=0, nonce=1055a4f96518, datestamp=1645556905 (Feb 22 2022 19:08:25)
+0485.628 (1) Examining (for databases) backup set with group_id=0, nonce=7173dadf0c48, datestamp=1643181433 (Jan 26 2022 07:17:13)
+0485.628 (1) Examining (for databases) backup set with group_id=0, nonce=679b98468a2b, datestamp=1641503969 (Jan 06 2022 21:19:29)
+0485.628 (1) Examining (for databases) backup set with group_id=0, nonce=b32362f99a5a, datestamp=1636571226 (Nov 10 2021 19:07:06)
+0485.628 (1) Examining (for databases) backup set with group_id=0, nonce=864ac9888d26, datestamp=1631171451 (Sep 09 2021 07:10:51)
+0485.628 (1) Examining (for databases) backup set with group_id=0, nonce=d3e6414b6171, datestamp=1626808024 (Jul 20 2021 19:07:04)
+0485.628 (1) Examining (for databases) backup set with group_id=0, nonce=6844a45bcc68, datestamp=1620868231 (May 13 2021 01:10:31)
+0485.628 (1) Examining (for databases) backup set with group_id=0, nonce=b4dc681669be, datestamp=1618521108 (Apr 15 2021 21:11:48)
+0485.628 (1) Examining (for databases) backup set with group_id=0, nonce=6ad370f9fc86, datestamp=1615360580 (Mar 10 2021 07:16:20)
+0485.628 (1) Number of backup sets in history: 29; groups (files): 24
+0485.630 (1) Examining (for files) backup set with nonce=c5885fc162b2, datestamp=1702971004 (Dec 19 2023 07:30:04)
+0485.630 (1) This backup set is the backup set just made, so will not be deleted.
+0485.630 (1) This backup set remains non-empty (f=1/d=1); will retain in history
+0485.631 (1) Examining (for files) backup set with nonce=6a6f1590238e, datestamp=1702771821 (Dec 17 2023 00:10:21)
+0485.631 (1) This backup set remains non-empty (f=1/d=1); will retain in history
+0485.631 (1) Examining (for files) backup set with nonce=e8ff9cc42ade, datestamp=1702166926 (Dec 10 2023 00:08:46)
+0485.631 (1) This backup set remains non-empty (f=1/d=0); will retain in history
+0485.632 (1) Examining (for files) backup set with nonce=6c6af818ec64, datestamp=1701984418 (Dec 07 2023 21:26:58)
+0485.632 (1) This backup set (1701984418) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0485.632 (1) This backup set remains non-empty (f=1/d=0); will retain in history
+0485.632 (1) Examining (for files) backup set with nonce=2903696c9f15, datestamp=1699461659 (Nov 08 2023 16:40:59)
+0485.632 (1) This backup set (1699461659) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0485.632 (1) This backup set remains non-empty (f=1/d=0); will retain in history
+0485.632 (1) Examining (for files) backup set with nonce=4c9c5968d62a, datestamp=1699514304 (Nov 09 2023 07:18:24)
+0485.632 (1) This backup set (1699514304) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0485.632 (1) This backup set remains non-empty (f=1/d=0); will retain in history
+0485.632 (1) Examining (for files) backup set with nonce=ee8718351cb4, datestamp=1697181704 (Oct 13 2023 07:21:44)
+0485.632 (1) This backup set (1697181704) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0485.632 (1) This backup set remains non-empty (f=1/d=0); will retain in history
+0485.632 (1) Examining (for files) backup set with nonce=41318e1d4a8b, datestamp=1693336343 (Aug 29 2023 19:12:23)
+0485.632 (1) This backup set (1693336343) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0485.632 (1) This backup set remains non-empty (f=1/d=0); will retain in history
+0485.632 (1) Examining (for files) backup set with nonce=5d39f43623ce, datestamp=1691565030 (Aug 09 2023 07:10:30)
+0485.632 (1) This backup set (1691565030) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0485.632 (1) This backup set remains non-empty (f=1/d=0); will retain in history
+0485.632 (1) Examining (for files) backup set with nonce=47024d16963a, datestamp=1684264195 (May 16 2023 19:09:55)
+0485.632 (1) This backup set (1684264195) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0485.632 (1) This backup set remains non-empty (f=1/d=0); will retain in history
+0485.632 (1) Examining (for files) backup set with nonce=ab33ca77a088, datestamp=1684567758 (May 20 2023 07:29:18)
+0485.632 (1) This backup set (1684567758) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0485.632 (1) This backup set remains non-empty (f=1/d=0); will retain in history
+0485.632 (1) Examining (for files) backup set with nonce=354fc8adb528, datestamp=1680117197 (Mar 29 2023 19:13:17)
+0485.632 (1) This backup set (1680117197) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0485.632 (1) This backup set remains non-empty (f=1/d=0); will retain in history
+0485.632 (1) Examining (for files) backup set with nonce=2271f8bcb113, datestamp=1668583104 (Nov 16 2022 07:18:24)
+0485.632 (1) This backup set (1668583104) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0485.632 (1) This backup set remains non-empty (f=1/d=0); will retain in history
+0485.632 (1) Examining (for files) backup set with nonce=cf5b79987112, datestamp=1667372857 (Nov 02 2022 07:07:37)
+0485.632 (1) This backup set (1667372857) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0485.632 (1) This backup set remains non-empty (f=1/d=0); will retain in history
+0485.632 (1) Examining (for files) backup set with nonce=e64370f588a2, datestamp=1666061517 (Oct 18 2022 02:51:57)
+0485.632 (1) This backup set (1666061517) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0485.632 (1) This backup set remains non-empty (f=1/d=0); will retain in history
+0485.632 (1) Examining (for files) backup set with nonce=6ed356b3467b, datestamp=1661929833 (Aug 31 2022 07:10:33)
+0485.633 (1) This backup set (1661929833) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0485.633 (1) This backup set remains non-empty (f=1/d=0); will retain in history
+0485.633 (1) Examining (for files) backup set with nonce=00ef37ef07e6, datestamp=1657652929 (Jul 12 2022 19:08:49)
+0485.633 (1) This backup set (1657652929) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0485.633 (1) This backup set remains non-empty (f=1/d=0); will retain in history
+0485.633 (1) Examining (for files) backup set with nonce=691b274f9ed2, datestamp=1653462757 (May 25 2022 07:12:37)
+0485.633 (1) This backup set (1653462757) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0485.633 (1) This backup set remains non-empty (f=1/d=0); will retain in history
+0485.633 (1) Examining (for files) backup set with nonce=fe5f605da315, datestamp=1649229015 (Apr 06 2022 07:10:15)
+0485.633 (1) This backup set (1649229015) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0485.633 (1) This backup set remains non-empty (f=1/d=0); will retain in history
+0485.633 (1) Examining (for files) backup set with nonce=5cb5f19b0a3b, datestamp=1646983439 (Mar 11 2022 07:23:59)
+0485.633 (1) This backup set (1646983439) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0485.633 (1) This backup set remains non-empty (f=1/d=0); will retain in history
+0485.633 (1) Examining (for files) backup set with nonce=1055a4f96518, datestamp=1645556905 (Feb 22 2022 19:08:25)
+0485.633 (1) This backup set (1645556905) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0485.633 (1) This backup set remains non-empty (f=1/d=0); will retain in history
+0485.633 (1) Examining (for files) backup set with nonce=7173dadf0c48, datestamp=1643181433 (Jan 26 2022 07:17:13)
+0485.633 (1) This backup set (1643181433) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0485.633 (1) This backup set remains non-empty (f=1/d=0); will retain in history
+0485.633 (1) Examining (for files) backup set with nonce=679b98468a2b, datestamp=1641503969 (Jan 06 2022 21:19:29)
+0485.633 (1) This backup set (1641503969) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0485.633 (1) This backup set remains non-empty (f=1/d=0); will retain in history
+0485.633 (1) Examining (for files) backup set with nonce=b32362f99a5a, datestamp=1636571226 (Nov 10 2021 19:07:06)
+0485.633 (1) This backup set (1636571226) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0485.633 (1) This backup set remains non-empty (f=1/d=0); will retain in history
+0485.633 (1) Examining (for files) backup set with nonce=864ac9888d26, datestamp=1631171451 (Sep 09 2021 07:10:51)
+0485.633 (1) This backup set (1631171451) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0485.633 (1) This backup set remains non-empty (f=1/d=0); will retain in history
+0485.633 (1) Examining (for files) backup set with nonce=d3e6414b6171, datestamp=1626808024 (Jul 20 2021 19:07:04)
+0485.633 (1) This backup set (1626808024) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0485.633 (1) This backup set remains non-empty (f=1/d=0); will retain in history
+0485.633 (1) Examining (for files) backup set with nonce=6844a45bcc68, datestamp=1620868231 (May 13 2021 01:10:31)
+0485.633 (1) This backup set (1620868231) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0485.633 (1) This backup set remains non-empty (f=1/d=0); will retain in history
+0485.633 (1) Examining (for files) backup set with nonce=b4dc681669be, datestamp=1618521108 (Apr 15 2021 21:11:48)
+0485.633 (1) This backup set (1618521108) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0485.633 (1) This backup set remains non-empty (f=1/d=0); will retain in history
+0485.633 (1) Examining (for files) backup set with nonce=6ad370f9fc86, datestamp=1615360580 (Mar 10 2021 07:16:20)
+0485.633 (1) This backup set (1615360580) was an automatic backup, and we have not yet reached any retain limits, so it will not be counted or pruned. Skipping.
+0485.633 (1) This backup set remains non-empty (f=1/d=0); will retain in history
+0485.633 (1) Retain: saving new backup history (sets now: 29) and finishing retain operation
+0485.661 (1) Resume backup (c5885fc162b2, 1): finish run
+0485.664 (1) [Info] Lock option (updraft_lock_c5885fc162b2, wp_options) released
+0485.666 (1) No email will/can be sent - the user has not configured an email address.
+0485.667 (1) The backup attempt has finished, apparently unsuccessfully
