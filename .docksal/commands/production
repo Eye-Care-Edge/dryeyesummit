@@ -1,0 +1,15 @@
+#!/bin/bash
+
+## Run @kanopi/pack in production mode for the theme
+##  - Use check-configuration to show the Webpack configuration
+##
+## Usage: fin production [check-configuration]
+##
+
+CHECK="$1"
+
+if [ "check-configuration" == "${CHECK}" ]; then
+	fin npm run production-configuration
+else
+	fin npm run production
+fi

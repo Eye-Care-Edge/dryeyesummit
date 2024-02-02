@@ -1,0 +1,30 @@
+#!/usr/bin/env bash
+
+## Refresh the site database from Pantheon
+##
+## Usage: fin refresh
+
+# Abort if anything fails
+set -e
+
+DOCROOT_PATH="${PROJECT_ROOT}/${DOCROOT}"
+
+cd $DOCROOT_PATH
+
+ENVIRONMENT=${1:-"$hostingenv"}
+
+echo "Pulling Database..."
+fin pull db -y --hosting-env=${ENVIRONMENT}
+
+echo "Run a search and replace for our domains..."
+BASE_DOMAIN="${hostingenv}-${hostingsite}.pantheonsite.io"
+
+BASIC_DOCKSAL_URL="https://${VIRTUAL_HOST}"
+
+fin wp search-replace ${BASE_DOMAIN} ${VIRTUAL_HOST} --url=${BASE_DOMAIN} --all-tables
+
+fin wp rewrite flush
+
+fin activate-theme
+
+fin restore-admin-user

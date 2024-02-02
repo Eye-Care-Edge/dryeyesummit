@@ -1,0 +1,41 @@
+#!/usr/bin/env bash
+#: exec_target = cli
+
+DOCROOT_PATH="${PROJECT_ROOT}/${DOCROOT}"
+cd $DOCROOT_PATH
+
+echo "##########"
+echo "### WARNING"
+echo "###"
+echo "### This takes a super long time to run becauser there are so many multisites."
+echo "##########"
+
+# Update the multisite urls for docksal
+SITE_LIST_FILE="/var/www/sites_list.tmp"
+rm -fr $SITE_LIST_FILE
+wp site list --format=csv --fields=url,blog_id > $SITE_LIST_FILE
+MYSQL_CONNECTION_DETAILS="-h db -puser -u user default"
+#skip table header and first/primary site
+sed -i '2d' $SITE_LIST_FILE
+while IFS= read -r LINE; do
+    SITE_URL=$(echo "$LINE" | awk -F, '{print $1}')
+    SITE_ID=$(echo "$LINE" | awk -F, '{print $2}')
+
+    # Create a clean subdomain ID from the URL.
+    DOMAIN=$(echo $SITE_URL | sed "s|https://| |g")
+    DOMAIN=$(echo $DOMAIN | sed "s|http://| |g")
+    BlOG_URL="$DOMAIN"
+    DOMAIN=$(echo $DOMAIN | sed "s|www.| |g")
+    DOMAIN=$(echo $DOMAIN | sed "s|/| |g")
+    DOMAIN_ID=$(echo "$DOMAIN" | awk -F. '{print $1}' | xargs echo -n)
+
+    # Search and replace details.
+    DOCKSAL_URL="http://$DOMAIN_ID.$VIRTUAL_HOST"
+    DOCKSAL_DOMAIN="$DOMAIN_ID.$VIRTUAL_HOST"
+
+    if [ ! -z "${DOMAIN_ID}" ]; then
+      echo "Updating ${SITE_URL} to ${DOCKSAL_URL} for domain ${BlOG_URL::-1}"
+      wp search-replace ${BlOG_URL::-1} $DOCKSAL_DOMAIN wp_blogs
+      wp search-replace ${SITE_URL::-1} $DOCKSAL_URL --url=$DOCKSAL_DOMAIN --skip-columns=guid
+    fi
+done < "$SITE_LIST_FILE"

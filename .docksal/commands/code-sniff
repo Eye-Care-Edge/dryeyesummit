@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+
+## Run the PHPCS or PHPCBF depending on what we pass it.
+##
+## Usage: fin code-standards [arguments]
+
+# Abort if anything fails
+set -e
+
+cd ${PROJECT_ROOT}
+fin composer phpcs
