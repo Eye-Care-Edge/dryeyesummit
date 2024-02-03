@@ -83,9 +83,9 @@ web/wp-content/uploads
 # ignore all mu-plugins, plugins, and themes
 # unless explicitly allowed at the end of this file
 # web/wp-content/mu-plugins/*
-web/wp-content/plugins/*
-web/wp-content/themes/*
-!web/wp-content/themes/kadence
+#web/wp-content/plugins/*
+#web/wp-content/themes/*
+#!web/wp-content/themes/kadence
 
 # large/disallowed file types
 # a CDN should be used for these
