@@ -134,8 +134,8 @@ web/wp-content/uploads
 
 
 # must use plugins
-!web/wp-content/mu-plugins/000-kanopi-app-loader.php
-!web/wp-content/mu-plugins/001-kanopi-wp-cfm.php
+#!web/wp-content/mu-plugins/000-kanopi-app-loader.php
+#!web/wp-content/mu-plugins/001-kanopi-wp-cfm.php
 !web/wp-content/mu-plugins/pantheon/
 !web/wp-content/mu-plugins/pantheon.php
 
@@ -146,7 +146,7 @@ web/wp-content/uploads
 .docksal/docksal-local.env
 web/wp-config-local.php
 
-web/wp-content/mu-plugins/vendor/
+# web/wp-content/mu-plugins/vendor/
 web/wp-content/themes/custom/**/vendor/
 node_modules/
 web/wp-content/themes/custom/**/assets/dist/
