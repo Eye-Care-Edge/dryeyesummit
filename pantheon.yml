@@ -31,9 +31,6 @@ workflows:
   sync_code:
     after:
       - type: webphp
-        description: Import configuration with WP-CFM after pushing up code.
-        script: private/scripts/wp_cfm.php
-      - type: webphp
         description: Log to New Relic
         script: private/pantheon/new-relic.php
       - type: webphp
@@ -42,9 +39,6 @@ workflows:
 
   deploy:
     after:
-      - type: webphp
-        description: Import configuration with WP-CFM after deployment.
-        script: private/scripts/wp_cfm.php
       - type: webphp
         description: Log to New Relic
         script: private/pantheon/new-relic.php
